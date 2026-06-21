@@ -1,0 +1,2 @@
+strategy,date,symbol,option_type,direction,body_pts,body_ratio,entry_u,exit_u,entry_prem,exit_prem,qty,pnl,result,candles_held,setup
+TREND,2026-06-18 09:15,HAL,CE,UPTREND,0,0,4441.5,4428.5,19.66,12.78,300,-2144.0,LOSS,5,EMA_BULL+LL

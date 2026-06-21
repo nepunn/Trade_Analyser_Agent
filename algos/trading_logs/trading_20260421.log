@@ -1,0 +1,20 @@
+2026-04-21 12:00:43,591 | INFO | ======================================================================
+2026-04-21 12:00:43,592 | INFO |   GROWW SMC TRADING BOT
+2026-04-21 12:00:43,592 | INFO | ======================================================================
+2026-04-21 12:00:43,592 | INFO |   Capital      : Rs.20,000
+2026-04-21 12:00:43,593 | INFO |   Risk/Trade   : 2.0%
+2026-04-21 12:00:43,593 | INFO |   Max Trades   : 2/day
+2026-04-21 12:00:43,593 | INFO |   Stocks       : RELIANCE, TCS
+2026-04-21 12:00:43,594 | INFO |   Mode         : [PAPER TRADING]
+2026-04-21 12:00:43,594 | INFO | ======================================================================
+2026-04-21 12:00:50,387 | ERROR | [ERROR] Groww API initialization failed: Authorisation failed. Your API token does not have the required permissions.
+2026-04-21 13:40:00,115 | INFO | ======================================================================
+2026-04-21 13:40:00,116 | INFO |   GROWW SMC TRADING BOT
+2026-04-21 13:40:00,116 | INFO | ======================================================================
+2026-04-21 13:40:00,117 | INFO |   Capital      : Rs.20,000
+2026-04-21 13:40:00,117 | INFO |   Risk/Trade   : 2.0%
+2026-04-21 13:40:00,117 | INFO |   Max Trades   : 2/day
+2026-04-21 13:40:00,118 | INFO |   Stocks       : RELIANCE, TCS
+2026-04-21 13:40:00,118 | INFO |   Mode         : [PAPER TRADING]
+2026-04-21 13:40:00,118 | INFO | ======================================================================
+2026-04-21 13:40:04,115 | ERROR | [ERROR] Groww API initialization failed: Authorisation failed. Your API token does not have the required permissions.

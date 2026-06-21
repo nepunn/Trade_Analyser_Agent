@@ -1,0 +1,1925 @@
+2026-06-05 15:24:32,897 | INFO | ======================================================================
+2026-06-05 15:24:32,897 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:24:32,898 | INFO | ======================================================================
+2026-06-05 15:24:32,898 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:24:32,898 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:24:32,898 | INFO |   Max Trades   : 2/day
+2026-06-05 15:24:32,898 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:24:32,898 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:24:32,899 | INFO | ======================================================================
+2026-06-05 15:24:35,744 | ERROR | [ERROR] Groww API initialization failed: [WARNING] Please set GROWW_API_KEY and GROWW_API_SECRET as environment variables
+2026-06-05 15:27:24,223 | INFO | ======================================================================
+2026-06-05 15:27:24,223 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:27:24,223 | INFO | ======================================================================
+2026-06-05 15:27:24,224 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:27:24,224 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:27:24,224 | INFO |   Max Trades   : 2/day
+2026-06-05 15:27:24,224 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:27:24,224 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:27:24,224 | INFO | ======================================================================
+2026-06-05 15:27:25,613 | INFO | [OK] Access token generated: eyJraWQiOiJaTUtjVXci...
+2026-06-05 15:27:26,471 | INFO | [OK] API connected! ICICIBANK LTP: Rs.1260.5
+2026-06-05 15:27:26,471 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 15:27:26,471 | INFO | ======================================================================
+2026-06-05 15:27:26,472 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 15:27:26,472 | INFO | ======================================================================
+2026-06-05 15:27:26,472 | WARNING | [BACKTEST] Historical data not available for RELIANCE
+2026-06-05 15:27:26,472 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 15:27:26,472 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 15:27:26,472 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 15:27:26,472 | INFO | ======================================================================
+2026-06-05 15:27:26,473 | WARNING | [BACKTEST] Historical data not available for TCS
+2026-06-05 15:27:26,473 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 15:27:26,473 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 15:27:26,473 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 15:27:26,473 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 15:27:26,473 | WARNING | 
+2026-06-05 15:27:26,473 | WARNING | Possible reasons:
+2026-06-05 15:27:26,473 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 15:27:26,473 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 15:27:26,473 | WARNING |   3. growwapi library version is outdated
+2026-06-05 15:27:26,474 | WARNING | 
+2026-06-05 15:27:26,474 | WARNING | Solutions:
+2026-06-05 15:27:26,475 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 15:27:26,475 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 15:27:26,475 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 15:27:26,475 | WARNING | 
+2026-06-05 15:27:26,475 | INFO | Continuing without backtest validation...
+2026-06-05 15:27:26,475 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 15:27:26,476 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 15:27:26,476 | INFO | 
+======================================================================
+2026-06-05 15:27:26,476 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 15:27:26,477 | INFO | ======================================================================
+2026-06-05 15:27:26,477 | INFO |   Date          : 2026-06-05
+2026-06-05 15:27:26,477 | INFO |   Total Signals : 0
+2026-06-05 15:27:26,477 | INFO |   Trades Taken  : 0
+2026-06-05 15:27:26,478 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 15:27:26,479 | INFO |   Mode          : [PAPER]
+2026-06-05 15:27:26,479 | INFO | ======================================================================
+2026-06-05 15:27:26,480 | INFO | 
+[OK] Session ended
+2026-06-05 15:43:02,207 | INFO | ======================================================================
+2026-06-05 15:43:02,207 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:43:02,208 | INFO | ======================================================================
+2026-06-05 15:43:02,208 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:43:02,208 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:43:02,208 | INFO |   Max Trades   : 2/day
+2026-06-05 15:43:02,209 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:43:02,209 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:43:02,209 | INFO | ======================================================================
+2026-06-05 15:43:03,650 | INFO | [OK] Using access token: eyJraWQiOiJaTUtjVXciLCJhbGciOi...
+2026-06-05 15:43:04,103 | ERROR | [ERROR] Groww API initialization failed: Access forbidden for this request.
+2026-06-05 15:43:46,465 | INFO | ======================================================================
+2026-06-05 15:43:46,466 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:43:46,466 | INFO | ======================================================================
+2026-06-05 15:43:46,466 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:43:46,466 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:43:46,466 | INFO |   Max Trades   : 2/day
+2026-06-05 15:43:46,467 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:43:46,467 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:43:46,467 | INFO | ======================================================================
+2026-06-05 15:43:47,837 | INFO | [OK] Using access token: eyJraWQiOiJaTUtjVXciLCJhbGciOi...
+2026-06-05 15:43:48,270 | ERROR | [ERROR] Groww API initialization failed: Access forbidden for this request.
+2026-06-05 15:47:19,982 | INFO | ======================================================================
+2026-06-05 15:47:19,982 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:47:19,982 | INFO | ======================================================================
+2026-06-05 15:47:19,982 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:47:19,982 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:47:19,983 | INFO |   Max Trades   : 2/day
+2026-06-05 15:47:19,983 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:47:19,983 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:47:19,983 | INFO | ======================================================================
+2026-06-05 15:47:20,844 | INFO | [OK] TOTP generated: 762224
+2026-06-05 15:47:20,845 | ERROR | [ERROR] Groww API initialization failed: Either totp or secret should be provided, not both.
+2026-06-05 15:48:09,237 | INFO | ======================================================================
+2026-06-05 15:48:09,238 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:48:09,238 | INFO | ======================================================================
+2026-06-05 15:48:09,238 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:48:09,239 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:48:09,240 | INFO |   Max Trades   : 2/day
+2026-06-05 15:48:09,243 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:48:09,244 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:48:09,244 | INFO | ======================================================================
+2026-06-05 15:48:10,117 | ERROR | [ERROR] Groww API initialization failed: Non-base32 digit found
+2026-06-05 15:50:34,056 | INFO | ======================================================================
+2026-06-05 15:50:34,057 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 15:50:34,057 | INFO | ======================================================================
+2026-06-05 15:50:34,057 | INFO |   Capital      : Rs.20,000
+2026-06-05 15:50:34,057 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 15:50:34,057 | INFO |   Max Trades   : 2/day
+2026-06-05 15:50:34,057 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 15:50:34,057 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 15:50:34,057 | INFO | ======================================================================
+2026-06-05 15:50:34,921 | ERROR | [ERROR] Groww API initialization failed: type object 'Config' has no attribute 'TOTP_SECRET'
+2026-06-05 16:04:14,347 | INFO | ======================================================================
+2026-06-05 16:04:14,347 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:04:14,348 | INFO | ======================================================================
+2026-06-05 16:04:14,348 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:04:14,348 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:04:14,348 | INFO |   Max Trades   : 2/day
+2026-06-05 16:04:14,348 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:04:14,349 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:04:14,349 | INFO | ======================================================================
+2026-06-05 16:04:15,910 | INFO | [OK] Access token obtained: eyJraWQiOiJaTUtjVXciLCJhbGciOi...
+2026-06-05 16:04:16,838 | INFO | [OK] API connected! ICICIBANK LTP: Rs.1262.1
+2026-06-05 16:04:16,838 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:04:16,839 | INFO | ======================================================================
+2026-06-05 16:04:16,839 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 16:04:16,839 | INFO | ======================================================================
+2026-06-05 16:04:16,840 | WARNING | [BACKTEST] Historical data not available for RELIANCE
+2026-06-05 16:04:16,840 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 16:04:16,840 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 16:04:16,840 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 16:04:16,840 | INFO | ======================================================================
+2026-06-05 16:04:16,840 | WARNING | [BACKTEST] Historical data not available for TCS
+2026-06-05 16:04:16,840 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 16:04:16,840 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 16:04:16,841 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 16:04:16,841 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 16:04:16,841 | WARNING | 
+2026-06-05 16:04:16,841 | WARNING | Possible reasons:
+2026-06-05 16:04:16,841 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 16:04:16,842 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 16:04:16,842 | WARNING |   3. growwapi library version is outdated
+2026-06-05 16:04:16,842 | WARNING | 
+2026-06-05 16:04:16,842 | WARNING | Solutions:
+2026-06-05 16:04:16,842 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 16:04:16,842 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 16:04:16,842 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 16:04:16,843 | WARNING | 
+2026-06-05 16:04:16,843 | INFO | Continuing without backtest validation...
+2026-06-05 16:04:16,843 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:04:16,843 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:04:16,843 | INFO | 
+======================================================================
+2026-06-05 16:04:16,844 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:04:16,844 | INFO | ======================================================================
+2026-06-05 16:04:16,844 | INFO |   Date          : 2026-06-05
+2026-06-05 16:04:16,846 | INFO |   Total Signals : 0
+2026-06-05 16:04:16,846 | INFO |   Trades Taken  : 0
+2026-06-05 16:04:16,847 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:04:16,847 | INFO |   Mode          : [PAPER]
+2026-06-05 16:04:16,847 | INFO | ======================================================================
+2026-06-05 16:04:16,847 | INFO | 
+[OK] Session ended
+2026-06-05 16:10:27,451 | INFO | ======================================================================
+2026-06-05 16:10:27,452 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:10:27,452 | INFO | ======================================================================
+2026-06-05 16:10:27,452 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:10:27,452 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:10:27,452 | INFO |   Max Trades   : 2/day
+2026-06-05 16:10:27,452 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:10:27,452 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:10:27,453 | INFO | ======================================================================
+2026-06-05 16:10:28,761 | ERROR | [ERROR] Groww API initialization failed: Authorisation failed. Your API token does not have the required permissions.
+2026-06-05 16:10:42,030 | INFO | ======================================================================
+2026-06-05 16:10:42,031 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:10:42,031 | INFO | ======================================================================
+2026-06-05 16:10:42,031 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:10:42,031 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:10:42,031 | INFO |   Max Trades   : 2/day
+2026-06-05 16:10:42,031 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:10:42,031 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:10:42,032 | INFO | ======================================================================
+2026-06-05 16:10:43,307 | INFO | [OK] Access token obtained: eyJraWQiOiJaTUtjVXciLCJhbGciOi...
+2026-06-05 16:10:44,207 | INFO | [OK] API connected! ICICIBANK LTP: Rs.1262.1
+2026-06-05 16:10:44,208 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:10:44,208 | INFO | ======================================================================
+2026-06-05 16:10:44,208 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 16:10:44,209 | INFO | ======================================================================
+2026-06-05 16:10:44,209 | WARNING | [BACKTEST] Historical data not available for RELIANCE
+2026-06-05 16:10:44,209 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 16:10:44,210 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 16:10:44,210 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 16:10:44,210 | INFO | ======================================================================
+2026-06-05 16:10:44,210 | WARNING | [BACKTEST] Historical data not available for TCS
+2026-06-05 16:10:44,210 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 16:10:44,211 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 16:10:44,211 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 16:10:44,211 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 16:10:44,211 | WARNING | 
+2026-06-05 16:10:44,211 | WARNING | Possible reasons:
+2026-06-05 16:10:44,211 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 16:10:44,212 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 16:10:44,212 | WARNING |   3. growwapi library version is outdated
+2026-06-05 16:10:44,212 | WARNING | 
+2026-06-05 16:10:44,212 | WARNING | Solutions:
+2026-06-05 16:10:44,212 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 16:10:44,212 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 16:10:44,212 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 16:10:44,212 | WARNING | 
+2026-06-05 16:10:44,213 | INFO | Continuing without backtest validation...
+2026-06-05 16:10:44,213 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:10:44,213 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:10:44,213 | INFO | 
+======================================================================
+2026-06-05 16:10:44,214 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:10:44,214 | INFO | ======================================================================
+2026-06-05 16:10:44,214 | INFO |   Date          : 2026-06-05
+2026-06-05 16:10:44,216 | INFO |   Total Signals : 0
+2026-06-05 16:10:44,216 | INFO |   Trades Taken  : 0
+2026-06-05 16:10:44,217 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:10:44,217 | INFO |   Mode          : [PAPER]
+2026-06-05 16:10:44,217 | INFO | ======================================================================
+2026-06-05 16:10:44,217 | INFO | 
+[OK] Session ended
+2026-06-05 16:15:22,831 | INFO | ======================================================================
+2026-06-05 16:15:22,832 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:15:22,832 | INFO | ======================================================================
+2026-06-05 16:15:22,832 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:15:22,832 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:15:22,835 | INFO |   Max Trades   : 2/day
+2026-06-05 16:15:22,835 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:15:22,836 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:15:22,838 | INFO | ======================================================================
+2026-06-05 16:15:23,325 | INFO | [OK] Access token obtained: eyJraWQiOiJaTUtjVXciLCJhbGciOi...
+2026-06-05 16:15:24,237 | INFO | [OK] API connected! ICICIBANK LTP: Rs.1262.1
+2026-06-05 16:15:24,238 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:15:24,238 | INFO | ======================================================================
+2026-06-05 16:15:24,239 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 16:15:24,239 | INFO | ======================================================================
+2026-06-05 16:15:24,240 | WARNING | [BACKTEST] Historical data not available for RELIANCE
+2026-06-05 16:15:24,240 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 16:15:24,240 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 16:15:24,240 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 16:15:24,241 | INFO | ======================================================================
+2026-06-05 16:15:24,241 | WARNING | [BACKTEST] Historical data not available for TCS
+2026-06-05 16:15:24,241 | WARNING | Groww API may not support historical data on your account.
+2026-06-05 16:15:24,241 | WARNING | Backtesting requires Groww Pro or API subscription.
+2026-06-05 16:15:24,241 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 16:15:24,241 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 16:15:24,241 | WARNING | 
+2026-06-05 16:15:24,242 | WARNING | Possible reasons:
+2026-06-05 16:15:24,242 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 16:15:24,242 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 16:15:24,242 | WARNING |   3. growwapi library version is outdated
+2026-06-05 16:15:24,242 | WARNING | 
+2026-06-05 16:15:24,242 | WARNING | Solutions:
+2026-06-05 16:15:24,242 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 16:15:24,242 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 16:15:24,242 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 16:15:24,242 | WARNING | 
+2026-06-05 16:15:24,242 | INFO | Continuing without backtest validation...
+2026-06-05 16:15:24,243 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:15:24,243 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:15:24,243 | INFO | 
+======================================================================
+2026-06-05 16:15:24,243 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:15:24,245 | INFO | ======================================================================
+2026-06-05 16:15:24,245 | INFO |   Date          : 2026-06-05
+2026-06-05 16:15:24,245 | INFO |   Total Signals : 0
+2026-06-05 16:15:24,246 | INFO |   Trades Taken  : 0
+2026-06-05 16:15:24,246 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:15:24,246 | INFO |   Mode          : [PAPER]
+2026-06-05 16:15:24,246 | INFO | ======================================================================
+2026-06-05 16:15:24,246 | INFO | 
+[OK] Session ended
+2026-06-05 16:22:27,400 | INFO | ======================================================================
+2026-06-05 16:22:27,400 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:22:27,400 | INFO | ======================================================================
+2026-06-05 16:22:27,400 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:22:27,400 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:22:27,400 | INFO |   Max Trades   : 2/day
+2026-06-05 16:22:27,400 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:22:27,400 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:22:27,400 | INFO | ======================================================================
+2026-06-05 16:22:28,848 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:22:29,329 | INFO | [OK] API connected! ICICIBANK LTP: Rs.1262.1
+2026-06-05 16:22:29,329 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:22:29,329 | INFO | ======================================================================
+2026-06-05 16:22:29,330 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 16:22:29,330 | INFO | ======================================================================
+2026-06-05 16:22:31,032 | WARNING | [BACKTEST] No trades generated for RELIANCE
+2026-06-05 16:22:31,033 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 16:22:31,033 | INFO | ======================================================================
+2026-06-05 16:22:32,590 | WARNING | [BACKTEST] No trades generated for TCS
+2026-06-05 16:22:32,590 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 16:22:32,591 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 16:22:32,591 | WARNING | 
+2026-06-05 16:22:32,591 | WARNING | Possible reasons:
+2026-06-05 16:22:32,591 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 16:22:32,592 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 16:22:32,592 | WARNING |   3. growwapi library version is outdated
+2026-06-05 16:22:32,592 | WARNING | 
+2026-06-05 16:22:32,592 | WARNING | Solutions:
+2026-06-05 16:22:32,592 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 16:22:32,592 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 16:22:32,592 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 16:22:32,592 | WARNING | 
+2026-06-05 16:22:32,592 | INFO | Continuing without backtest validation...
+2026-06-05 16:22:32,592 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:22:32,593 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:22:32,593 | INFO | 
+======================================================================
+2026-06-05 16:22:32,593 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:22:32,593 | INFO | ======================================================================
+2026-06-05 16:22:32,593 | INFO |   Date          : 2026-06-05
+2026-06-05 16:22:32,593 | INFO |   Total Signals : 0
+2026-06-05 16:22:32,593 | INFO |   Trades Taken  : 0
+2026-06-05 16:22:32,594 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:22:32,594 | INFO |   Mode          : [PAPER]
+2026-06-05 16:22:32,594 | INFO | ======================================================================
+2026-06-05 16:22:32,594 | INFO | 
+[OK] Session ended
+2026-06-05 16:25:06,653 | INFO | ======================================================================
+2026-06-05 16:25:06,653 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:25:06,654 | INFO | ======================================================================
+2026-06-05 16:25:06,654 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:25:06,654 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:25:06,654 | INFO |   Max Trades   : 2/day
+2026-06-05 16:25:06,654 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:25:06,654 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:25:06,654 | INFO | ======================================================================
+2026-06-05 16:25:07,323 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:25:07,801 | INFO | [OK] API connected! ICICIBANK LTP: Rs.1262.1
+2026-06-05 16:25:07,802 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:25:07,802 | INFO | ======================================================================
+2026-06-05 16:25:07,802 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 16:25:07,803 | INFO | ======================================================================
+2026-06-05 16:25:09,560 | WARNING | [BACKTEST] No trades generated for RELIANCE
+2026-06-05 16:25:09,561 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 16:25:09,561 | INFO | ======================================================================
+2026-06-05 16:25:11,261 | WARNING | [BACKTEST] No trades generated for TCS
+2026-06-05 16:25:11,261 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 16:25:11,261 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 16:25:11,262 | WARNING | 
+2026-06-05 16:25:11,262 | WARNING | Possible reasons:
+2026-06-05 16:25:11,262 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 16:25:11,262 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 16:25:11,262 | WARNING |   3. growwapi library version is outdated
+2026-06-05 16:25:11,262 | WARNING | 
+2026-06-05 16:25:11,262 | WARNING | Solutions:
+2026-06-05 16:25:11,262 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 16:25:11,262 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 16:25:11,262 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 16:25:11,262 | WARNING | 
+2026-06-05 16:25:11,263 | INFO | Continuing without backtest validation...
+2026-06-05 16:25:11,263 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:25:11,263 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:25:11,263 | INFO | 
+======================================================================
+2026-06-05 16:25:11,263 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:25:11,263 | INFO | ======================================================================
+2026-06-05 16:25:11,263 | INFO |   Date          : 2026-06-05
+2026-06-05 16:25:11,263 | INFO |   Total Signals : 0
+2026-06-05 16:25:11,263 | INFO |   Trades Taken  : 0
+2026-06-05 16:25:11,263 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:25:11,263 | INFO |   Mode          : [PAPER]
+2026-06-05 16:25:11,263 | INFO | ======================================================================
+2026-06-05 16:25:11,263 | INFO | 
+[OK] Session ended
+2026-06-05 16:39:16,014 | INFO | ======================================================================
+2026-06-05 16:39:16,015 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:39:16,015 | INFO | ======================================================================
+2026-06-05 16:39:16,015 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:39:16,015 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:39:16,016 | INFO |   Max Trades   : 2/day
+2026-06-05 16:39:16,017 | INFO |   Stocks       : RELIANCE, TCS
+2026-06-05 16:39:16,017 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:39:16,017 | INFO | ======================================================================
+2026-06-05 16:39:16,456 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:39:16,923 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:39:16,923 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:39:16,924 | INFO | ======================================================================
+2026-06-05 16:39:16,924 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 30 days
+2026-06-05 16:39:16,924 | INFO | ======================================================================
+2026-06-05 16:39:19,410 | WARNING | [BACKTEST] No trades generated for RELIANCE
+2026-06-05 16:39:19,410 | INFO | 
+[BACKTEST] Testing TCS - Last 30 days
+2026-06-05 16:39:19,410 | INFO | ======================================================================
+2026-06-05 16:39:21,707 | INFO | 
+[BACKTEST RESULTS] TCS
+2026-06-05 16:39:21,707 | INFO | ======================================================================
+2026-06-05 16:39:21,708 | INFO |   Period         : 2026-05-06 to 2026-06-05
+2026-06-05 16:39:21,708 | INFO |   Total Trades   : 1
+2026-06-05 16:39:21,708 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 16:39:21,708 | INFO |   Losses         : 1
+2026-06-05 16:39:21,708 | INFO |   Win Rate       : 0.0%
+2026-06-05 16:39:21,708 | INFO |   Profit Factor  : 0.00
+2026-06-05 16:39:21,708 | INFO |   Net P&L        : Rs.-453.51 (-2.27%)
+2026-06-05 16:39:21,708 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 16:39:21,708 | INFO |   Avg Loss       : Rs.453.51
+2026-06-05 16:39:21,709 | INFO |   Max Drawdown   : 2.27%
+2026-06-05 16:39:21,709 | INFO | ======================================================================
+2026-06-05 16:39:21,709 | WARNING | [FAIL] TCS FAILED backtest criteria
+2026-06-05 16:39:21,709 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 16:39:21,709 | WARNING |   - Profit factor 0.00 < 1.3
+2026-06-05 16:39:21,709 | INFO | 
+[BACKTEST SUMMARY] All Stocks
+2026-06-05 16:39:21,710 | INFO | ======================================================================
+2026-06-05 16:39:21,710 | INFO |   [FAIL] TCS: 0.0% WR | 0.00 PF | Rs.-454
+2026-06-05 16:39:21,710 | INFO | ======================================================================
+2026-06-05 16:39:21,710 | WARNING | 
+[WARNING] No stocks passed backtest criteria!
+2026-06-05 16:39:21,710 | WARNING | Consider:
+2026-06-05 16:39:21,710 | WARNING |   1. Lowering MIN_WIN_RATE or MIN_PROFIT_FACTOR
+2026-06-05 16:39:21,710 | WARNING |   2. Testing different stocks
+2026-06-05 16:39:21,711 | WARNING |   3. Adjusting SMC parameters
+2026-06-05 16:39:21,711 | INFO | 
+Continuing with all stocks anyway...
+2026-06-05 16:39:31,865 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:39:31,866 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:39:31,866 | INFO | 
+======================================================================
+2026-06-05 16:39:31,866 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:39:31,866 | INFO | ======================================================================
+2026-06-05 16:39:31,866 | INFO |   Date          : 2026-06-05
+2026-06-05 16:39:31,866 | INFO |   Total Signals : 0
+2026-06-05 16:39:31,867 | INFO |   Trades Taken  : 0
+2026-06-05 16:39:31,867 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:39:31,867 | INFO |   Mode          : [PAPER]
+2026-06-05 16:39:31,867 | INFO | ======================================================================
+2026-06-05 16:39:31,867 | INFO | 
+[OK] Session ended
+2026-06-05 16:46:24,993 | INFO | ======================================================================
+2026-06-05 16:46:24,993 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:46:24,993 | INFO | ======================================================================
+2026-06-05 16:46:24,994 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:46:24,994 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:46:24,994 | INFO |   Max Trades   : 2/day
+2026-06-05 16:46:24,994 | INFO |   Stocks       : ADANI POWER
+2026-06-05 16:46:24,994 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:46:24,994 | INFO | ======================================================================
+2026-06-05 16:46:25,442 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:46:25,912 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:46:25,913 | INFO | 
+[*] Running backtests on all stocks...
+2026-06-05 16:46:25,913 | INFO | ======================================================================
+2026-06-05 16:46:25,913 | INFO | 
+[BACKTEST] Testing ADANI POWER - Last 30 days
+2026-06-05 16:46:25,913 | INFO | ======================================================================
+2026-06-05 16:46:26,838 | WARNING | [BACKTEST] No candle data returned for ADANI POWER
+2026-06-05 16:46:26,838 | WARNING | 
+[WARNING] Backtesting failed for all stocks!
+2026-06-05 16:46:26,839 | WARNING | Your Groww API account may not support historical data.
+2026-06-05 16:46:26,839 | WARNING | 
+2026-06-05 16:46:26,840 | WARNING | Possible reasons:
+2026-06-05 16:46:26,840 | WARNING |   1. Free Groww account (historical data needs Pro/API subscription)
+2026-06-05 16:46:26,840 | WARNING |   2. API key doesn't have historical data permissions
+2026-06-05 16:46:26,841 | WARNING |   3. growwapi library version is outdated
+2026-06-05 16:46:26,841 | WARNING | 
+2026-06-05 16:46:26,841 | WARNING | Solutions:
+2026-06-05 16:46:26,842 | WARNING |   1. Upgrade to Groww Pro or API subscription
+2026-06-05 16:46:26,842 | WARNING |   2. Use alternative: Set BACKTEST_ENABLED = False
+2026-06-05 16:46:26,842 | WARNING |   3. Update library: pip install growwapi --upgrade
+2026-06-05 16:46:26,846 | WARNING | 
+2026-06-05 16:46:26,846 | INFO | Continuing without backtest validation...
+2026-06-05 16:46:26,847 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:46:26,847 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:46:26,848 | INFO | 
+======================================================================
+2026-06-05 16:46:26,848 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:46:26,848 | INFO | ======================================================================
+2026-06-05 16:46:26,849 | INFO |   Date          : 2026-06-05
+2026-06-05 16:46:26,849 | INFO |   Total Signals : 0
+2026-06-05 16:46:26,849 | INFO |   Trades Taken  : 0
+2026-06-05 16:46:26,850 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:46:26,850 | INFO |   Mode          : [PAPER]
+2026-06-05 16:46:26,850 | INFO | ======================================================================
+2026-06-05 16:46:26,850 | INFO | 
+[OK] Session ended
+2026-06-05 16:51:14,610 | INFO | ======================================================================
+2026-06-05 16:51:14,611 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:51:14,611 | INFO | ======================================================================
+2026-06-05 16:51:14,611 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:51:14,611 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:51:14,611 | INFO |   Max Trades   : 2/day
+2026-06-05 16:51:14,611 | INFO |   Stocks       : SBIN
+2026-06-05 16:51:14,611 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:51:14,611 | INFO | ======================================================================
+2026-06-05 16:51:15,042 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:51:15,475 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:51:15,475 | INFO | 
+[*] Running backtest for: SBIN
+2026-06-05 16:51:15,475 | INFO | ======================================================================
+2026-06-05 16:51:15,475 | INFO | 
+[BACKTEST] Testing SBIN - Last 30 days
+2026-06-05 16:51:15,476 | INFO | ======================================================================
+2026-06-05 16:51:17,674 | WARNING | [BACKTEST] No trades generated for SBIN
+2026-06-05 16:51:17,674 | WARNING | 
+[SKIP] SBIN: Could not fetch historical data
+2026-06-05 16:51:17,675 | INFO | ======================================================================
+2026-06-05 16:51:21,086 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:51:21,087 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:51:21,087 | INFO | 
+======================================================================
+2026-06-05 16:51:21,087 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:51:21,087 | INFO | ======================================================================
+2026-06-05 16:51:21,088 | INFO |   Date          : 2026-06-05
+2026-06-05 16:51:21,088 | INFO |   Total Signals : 0
+2026-06-05 16:51:21,088 | INFO |   Trades Taken  : 0
+2026-06-05 16:51:21,089 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:51:21,089 | INFO |   Mode          : [PAPER]
+2026-06-05 16:51:21,089 | INFO | ======================================================================
+2026-06-05 16:51:21,090 | INFO | 
+[OK] Session ended
+2026-06-05 16:52:16,644 | INFO | ======================================================================
+2026-06-05 16:52:16,645 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:52:16,645 | INFO | ======================================================================
+2026-06-05 16:52:16,645 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:52:16,645 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:52:16,645 | INFO |   Max Trades   : 2/day
+2026-06-05 16:52:16,645 | INFO |   Stocks       : ADANIPORTS, HDFCBANK
+2026-06-05 16:52:16,645 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:52:16,646 | INFO | ======================================================================
+2026-06-05 16:52:17,119 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:52:17,608 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:52:17,609 | INFO | 
+[*] Running backtest for: ADANIPORTS, HDFCBANK
+2026-06-05 16:52:17,609 | INFO | ======================================================================
+2026-06-05 16:52:17,610 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:52:17,610 | INFO | ======================================================================
+2026-06-05 16:52:38,040 | INFO | ======================================================================
+2026-06-05 16:52:38,040 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:52:38,041 | INFO | ======================================================================
+2026-06-05 16:52:38,041 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:52:38,041 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:52:38,042 | INFO |   Max Trades   : 2/day
+2026-06-05 16:52:38,042 | INFO |   Stocks       : ADANIPORTS, HDFCBANK
+2026-06-05 16:52:38,042 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:52:38,042 | INFO | ======================================================================
+2026-06-05 16:52:38,477 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:52:38,946 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:52:38,947 | INFO | 
+[*] Running backtest for: ADANIPORTS, HDFCBANK
+2026-06-05 16:52:38,948 | INFO | ======================================================================
+2026-06-05 16:52:38,948 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:52:38,949 | INFO | ======================================================================
+2026-06-05 16:53:03,416 | INFO | ======================================================================
+2026-06-05 16:53:03,417 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:53:03,417 | INFO | ======================================================================
+2026-06-05 16:53:03,417 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:53:03,417 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:53:03,417 | INFO |   Max Trades   : 2/day
+2026-06-05 16:53:03,417 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 16:53:03,418 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:53:03,418 | INFO | ======================================================================
+2026-06-05 16:53:03,852 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:53:04,345 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:53:04,346 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 16:53:04,347 | INFO | ======================================================================
+2026-06-05 16:53:04,347 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:53:04,347 | INFO | ======================================================================
+2026-06-05 16:54:13,759 | INFO | ======================================================================
+2026-06-05 16:54:13,759 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:54:13,759 | INFO | ======================================================================
+2026-06-05 16:54:13,759 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:54:13,759 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:54:13,759 | INFO |   Max Trades   : 2/day
+2026-06-05 16:54:13,759 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 16:54:13,760 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:54:13,760 | INFO | ======================================================================
+2026-06-05 16:54:14,190 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:54:14,636 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:54:14,637 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 16:54:14,637 | INFO | ======================================================================
+2026-06-05 16:54:14,637 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:54:14,637 | INFO | ======================================================================
+2026-06-05 16:54:40,819 | INFO | ======================================================================
+2026-06-05 16:54:40,819 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:54:40,819 | INFO | ======================================================================
+2026-06-05 16:54:40,819 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:54:40,819 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:54:40,819 | INFO |   Max Trades   : 2/day
+2026-06-05 16:54:40,819 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK, BAJAJ-AUTO, BAJFINANCE
+2026-06-05 16:54:40,819 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:54:40,819 | INFO | ======================================================================
+2026-06-05 16:54:41,244 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:54:41,729 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:54:41,729 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK, BAJAJ-AUTO, BAJFINANCE
+2026-06-05 16:54:41,729 | INFO | ======================================================================
+2026-06-05 16:54:41,729 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:54:41,729 | INFO | ======================================================================
+2026-06-05 16:55:51,182 | INFO | ======================================================================
+2026-06-05 16:55:51,182 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:55:51,183 | INFO | ======================================================================
+2026-06-05 16:55:51,183 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:55:51,183 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:55:51,183 | INFO |   Max Trades   : 2/day
+2026-06-05 16:55:51,183 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 16:55:51,183 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:55:51,183 | INFO | ======================================================================
+2026-06-05 16:55:51,604 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:55:52,078 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:55:52,079 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 16:55:52,079 | INFO | ======================================================================
+2026-06-05 16:55:52,080 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:55:52,080 | INFO | ======================================================================
+2026-06-05 16:56:41,646 | INFO | ======================================================================
+2026-06-05 16:56:41,646 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:56:41,647 | INFO | ======================================================================
+2026-06-05 16:56:41,647 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:56:41,647 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:56:41,647 | INFO |   Max Trades   : 2/day
+2026-06-05 16:56:41,647 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 16:56:41,647 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:56:41,647 | INFO | ======================================================================
+2026-06-05 16:56:42,087 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:56:42,554 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:56:42,554 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 16:56:42,554 | INFO | ======================================================================
+2026-06-05 16:56:42,554 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:56:42,554 | INFO | ======================================================================
+2026-06-05 16:56:44,802 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 16:56:44,802 | INFO | ======================================================================
+2026-06-05 16:56:44,802 | INFO |   Period         : 2026-05-06 to 2026-06-05
+2026-06-05 16:56:44,802 | INFO |   Total Trades   : 1
+2026-06-05 16:56:44,803 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 16:56:44,803 | INFO |   Losses         : 1
+2026-06-05 16:56:44,803 | INFO |   Win Rate       : 0.0%
+2026-06-05 16:56:44,803 | INFO |   Profit Factor  : 0.00
+2026-06-05 16:56:44,803 | INFO |   Net P&L        : Rs.-425.84 (-2.13%)
+2026-06-05 16:56:44,803 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 16:56:44,803 | INFO |   Avg Loss       : Rs.425.84
+2026-06-05 16:56:44,803 | INFO |   Max Drawdown   : 2.13%
+2026-06-05 16:56:44,803 | INFO | ======================================================================
+2026-06-05 16:56:44,803 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 16:56:44,803 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 16:56:44,803 | WARNING |   - Profit factor 0.00 < 1.3
+2026-06-05 16:56:44,804 | INFO | 
+[FAIL] ADANIPORTS: 0.0% WR | 0.00 PF | Rs.-426 | DD 2.1%
+2026-06-05 16:56:44,804 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 30 days
+2026-06-05 16:56:44,804 | INFO | ======================================================================
+2026-06-05 16:56:47,024 | WARNING | [BACKTEST] No trades generated for ASIANPAINT
+2026-06-05 16:56:47,025 | WARNING | 
+[SKIP] ASIANPAINT: Could not fetch historical data
+2026-06-05 16:56:47,025 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 30 days
+2026-06-05 16:56:47,025 | INFO | ======================================================================
+2026-06-05 16:56:49,199 | WARNING | [BACKTEST] No trades generated for AXISBANK
+2026-06-05 16:56:49,200 | WARNING | 
+[SKIP] AXISBANK: Could not fetch historical data
+2026-06-05 16:56:49,200 | INFO | ======================================================================
+2026-06-05 16:58:00,508 | INFO | ======================================================================
+2026-06-05 16:58:00,509 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 16:58:00,509 | INFO | ======================================================================
+2026-06-05 16:58:00,509 | INFO |   Capital      : Rs.20,000
+2026-06-05 16:58:00,509 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 16:58:00,509 | INFO |   Max Trades   : 2/day
+2026-06-05 16:58:00,509 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 16:58:00,510 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 16:58:00,510 | INFO | ======================================================================
+2026-06-05 16:58:00,984 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 16:58:01,455 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 16:58:01,456 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 16:58:01,457 | INFO | ======================================================================
+2026-06-05 16:58:01,457 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 16:58:01,458 | INFO | ======================================================================
+2026-06-05 16:58:03,888 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 16:58:03,888 | INFO | ======================================================================
+2026-06-05 16:58:03,889 | INFO |   Period         : 2026-05-06 to 2026-06-05
+2026-06-05 16:58:03,889 | INFO |   Total Trades   : 1
+2026-06-05 16:58:03,889 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 16:58:03,889 | INFO |   Losses         : 1
+2026-06-05 16:58:03,889 | INFO |   Win Rate       : 0.0%
+2026-06-05 16:58:03,889 | INFO |   Profit Factor  : 0.00
+2026-06-05 16:58:03,890 | INFO |   Net P&L        : Rs.-425.84 (-2.13%)
+2026-06-05 16:58:03,890 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 16:58:03,890 | INFO |   Avg Loss       : Rs.425.84
+2026-06-05 16:58:03,890 | INFO |   Max Drawdown   : 2.13%
+2026-06-05 16:58:03,891 | INFO | ======================================================================
+2026-06-05 16:58:03,891 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 16:58:03,891 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 16:58:03,891 | WARNING |   - Profit factor 0.00 < 1.3
+2026-06-05 16:58:03,892 | INFO | 
+[FAIL] ADANIPORTS: 0.0% WR | 0.00 PF | Rs.-426 | DD 2.1%
+2026-06-05 16:58:03,892 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 30 days
+2026-06-05 16:58:03,892 | INFO | ======================================================================
+2026-06-05 16:58:06,187 | WARNING | [BACKTEST] No trades generated for ASIANPAINT
+2026-06-05 16:58:06,188 | WARNING | 
+[SKIP] ASIANPAINT: Could not fetch historical data
+2026-06-05 16:58:06,189 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 30 days
+2026-06-05 16:58:06,189 | INFO | ======================================================================
+2026-06-05 16:58:08,443 | WARNING | [BACKTEST] No trades generated for AXISBANK
+2026-06-05 16:58:08,444 | WARNING | 
+[SKIP] AXISBANK: Could not fetch historical data
+2026-06-05 16:58:08,445 | INFO | ======================================================================
+2026-06-05 16:58:13,828 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 16:58:13,828 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 16:58:13,828 | INFO | 
+======================================================================
+2026-06-05 16:58:13,829 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 16:58:13,829 | INFO | ======================================================================
+2026-06-05 16:58:13,829 | INFO |   Date          : 2026-06-05
+2026-06-05 16:58:13,829 | INFO |   Total Signals : 0
+2026-06-05 16:58:13,829 | INFO |   Trades Taken  : 0
+2026-06-05 16:58:13,829 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 16:58:13,829 | INFO |   Mode          : [PAPER]
+2026-06-05 16:58:13,830 | INFO | ======================================================================
+2026-06-05 16:58:13,830 | INFO | 
+[OK] Session ended
+2026-06-05 17:03:49,860 | INFO | ======================================================================
+2026-06-05 17:03:49,861 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:03:49,861 | INFO | ======================================================================
+2026-06-05 17:03:49,861 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:03:49,861 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:03:49,861 | INFO |   Max Trades   : 2/day
+2026-06-05 17:03:49,862 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:03:49,862 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:03:49,862 | INFO | ======================================================================
+2026-06-05 17:03:50,487 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:03:50,990 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:03:50,991 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:03:50,991 | INFO | ======================================================================
+2026-06-05 17:03:50,991 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 90 days
+2026-06-05 17:03:50,992 | INFO | ======================================================================
+2026-06-05 17:03:51,457 | ERROR | [BACKTEST] Data fetch failed for ADANIPORTS: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 90 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:03:51,459 | WARNING | 
+[SKIP] ADANIPORTS: Could not fetch historical data
+2026-06-05 17:03:51,459 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 90 days
+2026-06-05 17:03:51,460 | INFO | ======================================================================
+2026-06-05 17:03:52,036 | ERROR | [BACKTEST] Data fetch failed for ASIANPAINT: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 90 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:03:52,038 | WARNING | 
+[SKIP] ASIANPAINT: Could not fetch historical data
+2026-06-05 17:03:52,039 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 90 days
+2026-06-05 17:03:52,039 | INFO | ======================================================================
+2026-06-05 17:03:52,528 | ERROR | [BACKTEST] Data fetch failed for AXISBANK: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 90 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:03:52,530 | WARNING | 
+[SKIP] AXISBANK: Could not fetch historical data
+2026-06-05 17:03:52,530 | INFO | ======================================================================
+2026-06-05 17:04:13,059 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:04:13,060 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:04:13,060 | INFO | 
+======================================================================
+2026-06-05 17:04:13,060 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:04:13,060 | INFO | ======================================================================
+2026-06-05 17:04:13,060 | INFO |   Date          : 2026-06-05
+2026-06-05 17:04:13,060 | INFO |   Total Signals : 0
+2026-06-05 17:04:13,061 | INFO |   Trades Taken  : 0
+2026-06-05 17:04:13,061 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:04:13,061 | INFO |   Mode          : [PAPER]
+2026-06-05 17:04:13,062 | INFO | ======================================================================
+2026-06-05 17:04:13,062 | INFO | 
+[OK] Session ended
+2026-06-05 17:05:15,541 | INFO | ======================================================================
+2026-06-05 17:05:15,541 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:05:15,541 | INFO | ======================================================================
+2026-06-05 17:05:15,541 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:05:15,541 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:05:15,542 | INFO |   Max Trades   : 2/day
+2026-06-05 17:05:15,542 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:05:15,542 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:05:15,542 | INFO | ======================================================================
+2026-06-05 17:05:15,974 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:05:16,415 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:05:16,415 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:05:16,416 | INFO | ======================================================================
+2026-06-05 17:05:16,416 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:05:16,417 | INFO | ======================================================================
+2026-06-05 17:05:16,877 | ERROR | [BACKTEST] Data fetch failed for ADANIPORTS: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 60 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:05:16,880 | WARNING | 
+[SKIP] ADANIPORTS: Could not fetch historical data
+2026-06-05 17:05:16,880 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 60 days
+2026-06-05 17:05:16,880 | INFO | ======================================================================
+2026-06-05 17:05:17,341 | ERROR | [BACKTEST] Data fetch failed for ASIANPAINT: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 60 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:05:17,343 | WARNING | 
+[SKIP] ASIANPAINT: Could not fetch historical data
+2026-06-05 17:05:17,343 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 60 days
+2026-06-05 17:05:17,344 | INFO | ======================================================================
+2026-06-05 17:05:17,772 | ERROR | [BACKTEST] Data fetch failed for AXISBANK: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 60 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:05:17,774 | WARNING | 
+[SKIP] AXISBANK: Could not fetch historical data
+2026-06-05 17:05:17,775 | INFO | ======================================================================
+2026-06-05 17:05:21,551 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:05:21,551 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:05:21,551 | INFO | 
+======================================================================
+2026-06-05 17:05:21,552 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:05:21,552 | INFO | ======================================================================
+2026-06-05 17:05:21,552 | INFO |   Date          : 2026-06-05
+2026-06-05 17:05:21,552 | INFO |   Total Signals : 0
+2026-06-05 17:05:21,553 | INFO |   Trades Taken  : 0
+2026-06-05 17:05:21,553 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:05:21,553 | INFO |   Mode          : [PAPER]
+2026-06-05 17:05:21,553 | INFO | ======================================================================
+2026-06-05 17:05:21,553 | INFO | 
+[OK] Session ended
+2026-06-05 17:07:49,827 | INFO | ======================================================================
+2026-06-05 17:07:49,827 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:07:49,828 | INFO | ======================================================================
+2026-06-05 17:07:49,828 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:07:49,828 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:07:49,828 | INFO |   Max Trades   : 2/day
+2026-06-05 17:07:49,828 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:07:49,828 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:07:49,828 | INFO | ======================================================================
+2026-06-05 17:07:50,270 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:07:50,740 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:07:50,741 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:07:50,741 | INFO | ======================================================================
+2026-06-05 17:07:50,741 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:07:50,741 | INFO | ======================================================================
+2026-06-05 17:07:51,190 | ERROR | [BACKTEST] Data fetch failed for ADANIPORTS: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 60 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:07:51,192 | WARNING | 
+[SKIP] ADANIPORTS: Could not fetch historical data
+2026-06-05 17:07:51,193 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 60 days
+2026-06-05 17:07:51,193 | INFO | ======================================================================
+2026-06-05 17:07:51,645 | ERROR | [BACKTEST] Data fetch failed for ASIANPAINT: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 60 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:07:51,648 | WARNING | 
+[SKIP] ASIANPAINT: Could not fetch historical data
+2026-06-05 17:07:51,649 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 60 days
+2026-06-05 17:07:51,649 | INFO | ======================================================================
+2026-06-05 17:07:52,116 | ERROR | [BACKTEST] Data fetch failed for AXISBANK: Interval 5minute can only be queried for a maximum of 30 days. Current request duration: 60 days. Please choose a larger interval or reduce the time range.
+2026-06-05 17:07:52,118 | WARNING | 
+[SKIP] AXISBANK: Could not fetch historical data
+2026-06-05 17:07:52,119 | INFO | ======================================================================
+2026-06-05 17:07:53,974 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:07:53,975 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:07:53,975 | INFO | 
+======================================================================
+2026-06-05 17:07:53,975 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:07:53,975 | INFO | ======================================================================
+2026-06-05 17:07:53,976 | INFO |   Date          : 2026-06-05
+2026-06-05 17:07:53,976 | INFO |   Total Signals : 0
+2026-06-05 17:07:53,976 | INFO |   Trades Taken  : 0
+2026-06-05 17:07:53,976 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:07:53,977 | INFO |   Mode          : [PAPER]
+2026-06-05 17:07:53,977 | INFO | ======================================================================
+2026-06-05 17:07:53,977 | INFO | 
+[OK] Session ended
+2026-06-05 17:12:07,656 | INFO | ======================================================================
+2026-06-05 17:12:07,656 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:12:07,656 | INFO | ======================================================================
+2026-06-05 17:12:07,656 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:12:07,657 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:12:07,657 | INFO |   Max Trades   : 2/day
+2026-06-05 17:12:07,657 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:12:07,657 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:12:07,657 | INFO | ======================================================================
+2026-06-05 17:12:08,069 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:12:08,552 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:12:08,552 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:12:08,552 | INFO | ======================================================================
+2026-06-05 17:12:08,553 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:12:08,553 | INFO | ======================================================================
+2026-06-05 17:12:08,553 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:12:21,671 | INFO | [BACKTEST] ADANIPORTS: 3389 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:13:21,162 | INFO | ======================================================================
+2026-06-05 17:13:21,162 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:13:21,162 | INFO | ======================================================================
+2026-06-05 17:13:21,162 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:13:21,162 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:13:21,162 | INFO |   Max Trades   : 2/day
+2026-06-05 17:13:21,163 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:13:21,163 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:13:21,163 | INFO | ======================================================================
+2026-06-05 17:13:21,669 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:13:22,144 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:13:22,145 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:13:22,145 | INFO | ======================================================================
+2026-06-05 17:13:22,145 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:13:22,145 | INFO | ======================================================================
+2026-06-05 17:13:22,145 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:13:33,683 | INFO | [BACKTEST] ADANIPORTS: 3389 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:13:37,048 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:13:37,048 | INFO | ======================================================================
+2026-06-05 17:13:37,048 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:13:37,048 | INFO |   Total Trades   : 3
+2026-06-05 17:13:37,049 | INFO |   Wins           : 1 (33.3%)
+2026-06-05 17:13:37,049 | INFO |   Losses         : 2
+2026-06-05 17:13:37,049 | INFO |   Win Rate       : 33.3%
+2026-06-05 17:13:37,049 | INFO |   Profit Factor  : 1.06
+2026-06-05 17:13:37,049 | INFO |   Net P&L        : Rs.+570.35 (+0.29%)
+2026-06-05 17:13:37,049 | INFO |   Avg Win        : Rs.9,675.37
+2026-06-05 17:13:37,049 | INFO |   Avg Loss       : Rs.4,552.51
+2026-06-05 17:13:37,049 | INFO |   Max Drawdown   : 4.55%
+2026-06-05 17:13:37,049 | INFO | ======================================================================
+2026-06-05 17:13:37,049 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:13:37,049 | WARNING |   - Win rate 33.3% < 60.0%
+2026-06-05 17:13:37,049 | WARNING |   - Profit factor 1.06 < 1.4
+2026-06-05 17:13:37,049 | INFO | 
+[FAIL] ADANIPORTS: 33.3% WR | 1.06 PF | Rs.+570 | DD 4.6%
+2026-06-05 17:13:37,049 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 60 days
+2026-06-05 17:13:37,049 | INFO | ======================================================================
+2026-06-05 17:13:37,049 | INFO | [BACKTEST] Fetching 60d of candles for ASIANPAINT in 7-day chunks...
+2026-06-05 17:13:48,300 | INFO | [BACKTEST] ASIANPAINT: 3356 x 5m | 1154 x 15m | 583 x 30m candles
+2026-06-05 17:13:51,605 | INFO | 
+[BACKTEST RESULTS] ASIANPAINT
+2026-06-05 17:13:51,605 | INFO | ======================================================================
+2026-06-05 17:13:51,605 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:13:51,605 | INFO |   Total Trades   : 2
+2026-06-05 17:13:51,606 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 17:13:51,606 | INFO |   Losses         : 2
+2026-06-05 17:13:51,606 | INFO |   Win Rate       : 0.0%
+2026-06-05 17:13:51,606 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:13:51,606 | INFO |   Net P&L        : Rs.-8,498.36 (-4.25%)
+2026-06-05 17:13:51,606 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 17:13:51,606 | INFO |   Avg Loss       : Rs.4,249.18
+2026-06-05 17:13:51,606 | INFO |   Max Drawdown   : 4.25%
+2026-06-05 17:13:51,606 | INFO | ======================================================================
+2026-06-05 17:13:51,606 | WARNING | [FAIL] ASIANPAINT FAILED backtest criteria
+2026-06-05 17:13:51,606 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 17:13:51,606 | WARNING |   - Profit factor 0.00 < 1.4
+2026-06-05 17:13:51,606 | INFO | 
+[FAIL] ASIANPAINT: 0.0% WR | 0.00 PF | Rs.-8,498 | DD 4.2%
+2026-06-05 17:13:51,606 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 60 days
+2026-06-05 17:13:51,606 | INFO | ======================================================================
+2026-06-05 17:13:51,606 | INFO | [BACKTEST] Fetching 60d of candles for AXISBANK in 7-day chunks...
+2026-06-05 17:14:46,517 | INFO | ======================================================================
+2026-06-05 17:14:46,517 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:14:46,517 | INFO | ======================================================================
+2026-06-05 17:14:46,517 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:14:46,517 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:14:46,517 | INFO |   Max Trades   : 2/day
+2026-06-05 17:14:46,518 | INFO |   Stocks       : ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:14:46,518 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:14:46,518 | INFO | ======================================================================
+2026-06-05 17:14:47,020 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:14:47,486 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:14:47,487 | INFO | 
+[*] Running backtest for: ADANIPORTS, ASIANPAINT, AXISBANK
+2026-06-05 17:14:47,488 | INFO | ======================================================================
+2026-06-05 17:14:47,488 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:14:47,488 | INFO | ======================================================================
+2026-06-05 17:14:47,489 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:14:59,141 | INFO | [BACKTEST] ADANIPORTS: 3389 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:15:02,307 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:15:02,308 | INFO | ======================================================================
+2026-06-05 17:15:02,308 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:15:02,308 | INFO |   Total Trades   : 3
+2026-06-05 17:15:02,308 | INFO |   Wins           : 1 (33.3%)
+2026-06-05 17:15:02,309 | INFO |   Losses         : 2
+2026-06-05 17:15:02,309 | INFO |   Win Rate       : 33.3%
+2026-06-05 17:15:02,309 | INFO |   Profit Factor  : 1.06
+2026-06-05 17:15:02,309 | INFO |   Net P&L        : Rs.+570.35 (+0.29%)
+2026-06-05 17:15:02,310 | INFO |   Avg Win        : Rs.9,675.37
+2026-06-05 17:15:02,310 | INFO |   Avg Loss       : Rs.4,552.51
+2026-06-05 17:15:02,310 | INFO |   Max Drawdown   : 4.55%
+2026-06-05 17:15:02,310 | INFO | ======================================================================
+2026-06-05 17:15:02,310 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:15:02,310 | WARNING |   - Win rate 33.3% < 60.0%
+2026-06-05 17:15:02,310 | WARNING |   - Profit factor 1.06 < 1.4
+2026-06-05 17:15:02,311 | INFO | 
+[FAIL] ADANIPORTS: 33.3% WR | 1.06 PF | Rs.+570 | DD 4.6%
+2026-06-05 17:15:02,311 | INFO | 
+[BACKTEST] Testing ASIANPAINT - Last 60 days
+2026-06-05 17:15:02,311 | INFO | ======================================================================
+2026-06-05 17:15:02,311 | INFO | [BACKTEST] Fetching 60d of candles for ASIANPAINT in 7-day chunks...
+2026-06-05 17:15:14,385 | INFO | [BACKTEST] ASIANPAINT: 3356 x 5m | 1154 x 15m | 583 x 30m candles
+2026-06-05 17:15:17,633 | INFO | 
+[BACKTEST RESULTS] ASIANPAINT
+2026-06-05 17:15:17,633 | INFO | ======================================================================
+2026-06-05 17:15:17,634 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:15:17,634 | INFO |   Total Trades   : 2
+2026-06-05 17:15:17,634 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 17:15:17,634 | INFO |   Losses         : 2
+2026-06-05 17:15:17,634 | INFO |   Win Rate       : 0.0%
+2026-06-05 17:15:17,634 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:15:17,634 | INFO |   Net P&L        : Rs.-8,498.36 (-4.25%)
+2026-06-05 17:15:17,634 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 17:15:17,635 | INFO |   Avg Loss       : Rs.4,249.18
+2026-06-05 17:15:17,635 | INFO |   Max Drawdown   : 4.25%
+2026-06-05 17:15:17,635 | INFO | ======================================================================
+2026-06-05 17:15:17,635 | WARNING | [FAIL] ASIANPAINT FAILED backtest criteria
+2026-06-05 17:15:17,635 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 17:15:17,635 | WARNING |   - Profit factor 0.00 < 1.4
+2026-06-05 17:15:17,635 | INFO | 
+[FAIL] ASIANPAINT: 0.0% WR | 0.00 PF | Rs.-8,498 | DD 4.2%
+2026-06-05 17:15:17,635 | INFO | 
+[BACKTEST] Testing AXISBANK - Last 60 days
+2026-06-05 17:15:17,635 | INFO | ======================================================================
+2026-06-05 17:15:17,635 | INFO | [BACKTEST] Fetching 60d of candles for AXISBANK in 7-day chunks...
+2026-06-05 17:15:28,991 | INFO | [BACKTEST] AXISBANK: 3359 x 5m | 1156 x 15m | 585 x 30m candles
+2026-06-05 17:15:32,145 | INFO | 
+[BACKTEST RESULTS] AXISBANK
+2026-06-05 17:15:32,145 | INFO | ======================================================================
+2026-06-05 17:15:32,145 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:15:32,145 | INFO |   Total Trades   : 3
+2026-06-05 17:15:32,145 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 17:15:32,145 | INFO |   Losses         : 3
+2026-06-05 17:15:32,146 | INFO |   Win Rate       : 0.0%
+2026-06-05 17:15:32,146 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:15:32,146 | INFO |   Net P&L        : Rs.-13,523.08 (-6.76%)
+2026-06-05 17:15:32,146 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 17:15:32,146 | INFO |   Avg Loss       : Rs.4,507.69
+2026-06-05 17:15:32,146 | INFO |   Max Drawdown   : 6.76%
+2026-06-05 17:15:32,146 | INFO | ======================================================================
+2026-06-05 17:15:32,146 | WARNING | [FAIL] AXISBANK FAILED backtest criteria
+2026-06-05 17:15:32,146 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 17:15:32,147 | WARNING |   - Profit factor 0.00 < 1.4
+2026-06-05 17:15:32,147 | INFO | 
+[FAIL] AXISBANK: 0.0% WR | 0.00 PF | Rs.-13,523 | DD 6.8%
+2026-06-05 17:15:32,147 | INFO | ======================================================================
+2026-06-05 17:15:39,796 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:15:39,796 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:15:39,796 | INFO | 
+======================================================================
+2026-06-05 17:15:39,797 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:15:39,797 | INFO | ======================================================================
+2026-06-05 17:15:39,797 | INFO |   Date          : 2026-06-05
+2026-06-05 17:15:39,797 | INFO |   Total Signals : 0
+2026-06-05 17:15:39,797 | INFO |   Trades Taken  : 0
+2026-06-05 17:15:39,798 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:15:39,798 | INFO |   Mode          : [PAPER]
+2026-06-05 17:15:39,798 | INFO | ======================================================================
+2026-06-05 17:15:39,798 | INFO | 
+[OK] Session ended
+2026-06-05 17:16:07,703 | INFO | ======================================================================
+2026-06-05 17:16:07,704 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:16:07,704 | INFO | ======================================================================
+2026-06-05 17:16:07,704 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:16:07,705 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:16:07,705 | INFO |   Max Trades   : 2/day
+2026-06-05 17:16:07,705 | INFO |   Stocks       : ADANIPOWER
+2026-06-05 17:16:07,705 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:16:07,705 | INFO | ======================================================================
+2026-06-05 17:16:08,120 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:16:08,584 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:16:08,585 | INFO | 
+[*] Running backtest for: ADANIPOWER
+2026-06-05 17:16:08,586 | INFO | ======================================================================
+2026-06-05 17:16:08,586 | INFO | 
+[BACKTEST] Testing ADANIPOWER - Last 60 days
+2026-06-05 17:16:08,587 | INFO | ======================================================================
+2026-06-05 17:16:08,587 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPOWER in 7-day chunks...
+2026-06-05 17:16:19,968 | INFO | [BACKTEST] ADANIPOWER: 3400 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:16:23,172 | WARNING | [BACKTEST] No trades generated for ADANIPOWER
+2026-06-05 17:16:23,173 | WARNING | 
+[SKIP] ADANIPOWER: Could not fetch historical data
+2026-06-05 17:16:23,173 | INFO | ======================================================================
+2026-06-05 17:16:28,670 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:16:28,671 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:16:28,671 | INFO | 
+======================================================================
+2026-06-05 17:16:28,671 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:16:28,671 | INFO | ======================================================================
+2026-06-05 17:16:28,672 | INFO |   Date          : 2026-06-05
+2026-06-05 17:16:28,672 | INFO |   Total Signals : 0
+2026-06-05 17:16:28,672 | INFO |   Trades Taken  : 0
+2026-06-05 17:16:28,672 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:16:28,672 | INFO |   Mode          : [PAPER]
+2026-06-05 17:16:28,673 | INFO | ======================================================================
+2026-06-05 17:16:28,673 | INFO | 
+[OK] Session ended
+2026-06-05 17:17:58,719 | INFO | ======================================================================
+2026-06-05 17:17:58,719 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:17:58,719 | INFO | ======================================================================
+2026-06-05 17:17:58,719 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:17:58,720 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:17:58,720 | INFO |   Max Trades   : 2/day
+2026-06-05 17:17:58,720 | INFO |   Stocks       : ADANIENT
+2026-06-05 17:17:58,720 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:17:58,720 | INFO | ======================================================================
+2026-06-05 17:17:59,196 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:17:59,653 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:17:59,653 | INFO | 
+[*] Running backtest for: ADANIENT
+2026-06-05 17:17:59,654 | INFO | ======================================================================
+2026-06-05 17:17:59,654 | INFO | 
+[BACKTEST] Testing ADANIENT - Last 60 days
+2026-06-05 17:17:59,655 | INFO | ======================================================================
+2026-06-05 17:17:59,655 | INFO | [BACKTEST] Fetching 60d of candles for ADANIENT in 7-day chunks...
+2026-06-05 17:18:10,900 | INFO | [BACKTEST] ADANIENT: 3382 x 5m | 1159 x 15m | 585 x 30m candles
+2026-06-05 17:18:14,121 | INFO | 
+[BACKTEST RESULTS] ADANIENT
+2026-06-05 17:18:14,122 | INFO | ======================================================================
+2026-06-05 17:18:14,122 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:18:14,122 | INFO |   Total Trades   : 4
+2026-06-05 17:18:14,122 | INFO |   Wins           : 1 (25.0%)
+2026-06-05 17:18:14,122 | INFO |   Losses         : 3
+2026-06-05 17:18:14,122 | INFO |   Win Rate       : 25.0%
+2026-06-05 17:18:14,122 | INFO |   Profit Factor  : 0.75
+2026-06-05 17:18:14,122 | INFO |   Net P&L        : Rs.-3,200.03 (-1.60%)
+2026-06-05 17:18:14,123 | INFO |   Avg Win        : Rs.9,689.04
+2026-06-05 17:18:14,123 | INFO |   Avg Loss       : Rs.4,296.36
+2026-06-05 17:18:14,123 | INFO |   Max Drawdown   : 6.15%
+2026-06-05 17:18:14,123 | INFO | ======================================================================
+2026-06-05 17:18:14,123 | WARNING | [FAIL] ADANIENT FAILED backtest criteria
+2026-06-05 17:18:14,123 | WARNING |   - Win rate 25.0% < 60.0%
+2026-06-05 17:18:14,123 | WARNING |   - Profit factor 0.75 < 1.4
+2026-06-05 17:18:14,123 | INFO | 
+[FAIL] ADANIENT: 25.0% WR | 0.75 PF | Rs.-3,200 | DD 6.1%
+2026-06-05 17:18:14,123 | INFO | ======================================================================
+2026-06-05 17:18:37,308 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:18:37,309 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:18:37,309 | INFO | 
+======================================================================
+2026-06-05 17:18:37,309 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:18:37,309 | INFO | ======================================================================
+2026-06-05 17:18:37,309 | INFO |   Date          : 2026-06-05
+2026-06-05 17:18:37,310 | INFO |   Total Signals : 0
+2026-06-05 17:18:37,310 | INFO |   Trades Taken  : 0
+2026-06-05 17:18:37,310 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:18:37,310 | INFO |   Mode          : [PAPER]
+2026-06-05 17:18:37,310 | INFO | ======================================================================
+2026-06-05 17:18:37,310 | INFO | 
+[OK] Session ended
+2026-06-05 17:21:50,291 | INFO | ======================================================================
+2026-06-05 17:21:50,292 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:21:50,292 | INFO | ======================================================================
+2026-06-05 17:21:50,292 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:21:50,292 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:21:50,292 | INFO |   Max Trades   : 2/day
+2026-06-05 17:21:50,292 | INFO |   Stocks       : SBIN
+2026-06-05 17:21:50,292 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:21:50,292 | INFO | ======================================================================
+2026-06-05 17:21:50,755 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:21:51,275 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:21:51,276 | INFO | 
+[*] Running backtest for: SBIN
+2026-06-05 17:21:51,276 | INFO | ======================================================================
+2026-06-05 17:21:51,276 | INFO | 
+[BACKTEST] Testing SBIN - Last 60 days
+2026-06-05 17:21:51,277 | INFO | ======================================================================
+2026-06-05 17:21:51,277 | INFO | [BACKTEST] Fetching 60d of candles for SBIN in 7-day chunks...
+2026-06-05 17:22:02,560 | INFO | [BACKTEST] SBIN: 3395 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:22:05,754 | INFO | 
+[BACKTEST RESULTS] SBIN
+2026-06-05 17:22:05,754 | INFO | ======================================================================
+2026-06-05 17:22:05,754 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:22:05,754 | INFO |   Total Trades   : 1
+2026-06-05 17:22:05,754 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 17:22:05,754 | INFO |   Losses         : 1
+2026-06-05 17:22:05,754 | INFO |   Win Rate       : 0.0%
+2026-06-05 17:22:05,754 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:22:05,755 | INFO |   Net P&L        : Rs.-4,528.05 (-2.26%)
+2026-06-05 17:22:05,755 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 17:22:05,755 | INFO |   Avg Loss       : Rs.4,528.05
+2026-06-05 17:22:05,755 | INFO |   Max Drawdown   : 2.26%
+2026-06-05 17:22:05,755 | INFO | ======================================================================
+2026-06-05 17:22:05,755 | WARNING | [FAIL] SBIN FAILED backtest criteria
+2026-06-05 17:22:05,755 | WARNING |   - Win rate 0.0% < 60.0%
+2026-06-05 17:22:05,755 | WARNING |   - Profit factor 0.00 < 1.4
+2026-06-05 17:22:05,756 | INFO | 
+[FAIL] SBIN: 0.0% WR | 0.00 PF | Rs.-4,528 | DD 2.3%
+2026-06-05 17:22:05,756 | INFO | ======================================================================
+2026-06-05 17:22:25,392 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:22:25,392 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:22:25,393 | INFO | 
+======================================================================
+2026-06-05 17:22:25,393 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:22:25,393 | INFO | ======================================================================
+2026-06-05 17:22:25,393 | INFO |   Date          : 2026-06-05
+2026-06-05 17:22:25,393 | INFO |   Total Signals : 0
+2026-06-05 17:22:25,393 | INFO |   Trades Taken  : 0
+2026-06-05 17:22:25,394 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:22:25,394 | INFO |   Mode          : [PAPER]
+2026-06-05 17:22:25,394 | INFO | ======================================================================
+2026-06-05 17:22:25,395 | INFO | 
+[OK] Session ended
+2026-06-05 17:22:28,804 | INFO | ======================================================================
+2026-06-05 17:22:28,805 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:22:28,805 | INFO | ======================================================================
+2026-06-05 17:22:28,805 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:22:28,805 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:22:28,805 | INFO |   Max Trades   : 2/day
+2026-06-05 17:22:28,805 | INFO |   Stocks       : HDFCBANK
+2026-06-05 17:22:28,805 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:22:28,806 | INFO | ======================================================================
+2026-06-05 17:22:29,238 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:22:29,714 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:22:29,715 | INFO | 
+[*] Running backtest for: HDFCBANK
+2026-06-05 17:22:29,716 | INFO | ======================================================================
+2026-06-05 17:22:29,716 | INFO | 
+[BACKTEST] Testing HDFCBANK - Last 60 days
+2026-06-05 17:22:29,716 | INFO | ======================================================================
+2026-06-05 17:22:29,717 | INFO | [BACKTEST] Fetching 60d of candles for HDFCBANK in 7-day chunks...
+2026-06-05 17:22:41,085 | INFO | [BACKTEST] HDFCBANK: 3393 x 5m | 1158 x 15m | 584 x 30m candles
+2026-06-05 17:22:44,440 | WARNING | [BACKTEST] No trades generated for HDFCBANK
+2026-06-05 17:22:44,441 | WARNING | 
+[SKIP] HDFCBANK: Could not fetch historical data
+2026-06-05 17:22:44,441 | INFO | ======================================================================
+2026-06-05 17:22:55,108 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:22:55,109 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:22:55,109 | INFO | 
+======================================================================
+2026-06-05 17:22:55,111 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:22:55,111 | INFO | ======================================================================
+2026-06-05 17:22:55,113 | INFO |   Date          : 2026-06-05
+2026-06-05 17:22:55,114 | INFO |   Total Signals : 0
+2026-06-05 17:22:55,115 | INFO |   Trades Taken  : 0
+2026-06-05 17:22:55,115 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:22:55,115 | INFO |   Mode          : [PAPER]
+2026-06-05 17:22:55,116 | INFO | ======================================================================
+2026-06-05 17:22:55,117 | INFO | 
+[OK] Session ended
+2026-06-05 17:25:01,767 | INFO | ======================================================================
+2026-06-05 17:25:01,767 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:25:01,767 | INFO | ======================================================================
+2026-06-05 17:25:01,767 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:25:01,768 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:25:01,768 | INFO |   Max Trades   : 2/day
+2026-06-05 17:25:01,768 | INFO |   Stocks       : ADANIPORTS, WIPRO, ETERNAL
+2026-06-05 17:25:01,768 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:25:01,768 | INFO | ======================================================================
+2026-06-05 17:25:02,153 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:25:02,525 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:25:02,526 | INFO | 
+[*] Running backtest for: ADANIPORTS, WIPRO, ETERNAL
+2026-06-05 17:25:02,526 | INFO | ======================================================================
+2026-06-05 17:25:02,527 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:25:02,527 | INFO | ======================================================================
+2026-06-05 17:25:02,527 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:25:11,276 | INFO | [BACKTEST] ADANIPORTS: 3389 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:25:13,758 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:25:13,758 | INFO | ======================================================================
+2026-06-05 17:25:13,759 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:25:13,759 | INFO |   Total Trades   : 3
+2026-06-05 17:25:13,759 | INFO |   Wins           : 1 (33.3%)
+2026-06-05 17:25:13,759 | INFO |   Losses         : 2
+2026-06-05 17:25:13,759 | INFO |   Win Rate       : 33.3%
+2026-06-05 17:25:13,759 | INFO |   Profit Factor  : 1.06
+2026-06-05 17:25:13,759 | INFO |   Net P&L        : Rs.+570.35 (+0.29%)
+2026-06-05 17:25:13,759 | INFO |   Avg Win        : Rs.9,675.37
+2026-06-05 17:25:13,759 | INFO |   Avg Loss       : Rs.4,552.51
+2026-06-05 17:25:13,759 | INFO |   Max Drawdown   : 4.55%
+2026-06-05 17:25:13,759 | INFO | ======================================================================
+2026-06-05 17:25:13,759 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:25:13,759 | WARNING |   - Win rate 33.3% < 60.0%
+2026-06-05 17:25:13,759 | WARNING |   - Profit factor 1.06 < 1.4
+2026-06-05 17:25:13,760 | INFO | 
+[FAIL] ADANIPORTS: 33.3% WR | 1.06 PF | Rs.+570 | DD 4.6%
+2026-06-05 17:25:13,760 | INFO | 
+[BACKTEST] Testing WIPRO - Last 60 days
+2026-06-05 17:25:13,760 | INFO | ======================================================================
+2026-06-05 17:25:13,760 | INFO | [BACKTEST] Fetching 60d of candles for WIPRO in 7-day chunks...
+2026-06-05 17:25:22,559 | INFO | [BACKTEST] WIPRO: 3398 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:25:25,164 | WARNING | [BACKTEST] No trades generated for WIPRO
+2026-06-05 17:25:25,164 | WARNING | 
+[SKIP] WIPRO: Could not fetch historical data
+2026-06-05 17:25:25,165 | INFO | 
+[BACKTEST] Testing ETERNAL - Last 60 days
+2026-06-05 17:25:25,165 | INFO | ======================================================================
+2026-06-05 17:25:25,165 | INFO | [BACKTEST] Fetching 60d of candles for ETERNAL in 7-day chunks...
+2026-06-05 17:25:33,864 | INFO | [BACKTEST] ETERNAL: 3395 x 5m | 1159 x 15m | 585 x 30m candles
+2026-06-05 17:25:36,545 | WARNING | [BACKTEST] No trades generated for ETERNAL
+2026-06-05 17:25:36,545 | WARNING | 
+[SKIP] ETERNAL: Could not fetch historical data
+2026-06-05 17:25:36,545 | INFO | ======================================================================
+2026-06-05 17:25:43,310 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:25:43,310 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:25:43,310 | INFO | 
+======================================================================
+2026-06-05 17:25:43,310 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:25:43,310 | INFO | ======================================================================
+2026-06-05 17:25:43,310 | INFO |   Date          : 2026-06-05
+2026-06-05 17:25:43,311 | INFO |   Total Signals : 0
+2026-06-05 17:25:43,311 | INFO |   Trades Taken  : 0
+2026-06-05 17:25:43,311 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:25:43,311 | INFO |   Mode          : [PAPER]
+2026-06-05 17:25:43,311 | INFO | ======================================================================
+2026-06-05 17:25:43,311 | INFO | 
+[OK] Session ended
+2026-06-05 17:51:12,193 | INFO | ======================================================================
+2026-06-05 17:51:12,193 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:51:12,193 | INFO | ======================================================================
+2026-06-05 17:51:12,193 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:51:12,193 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:51:12,194 | INFO |   Max Trades   : 2/day
+2026-06-05 17:51:12,194 | INFO |   Stocks       : ADANIPORTS, WIPRO, ETERNAL
+2026-06-05 17:51:12,194 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:51:12,194 | INFO | ======================================================================
+2026-06-05 17:51:12,539 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:51:12,905 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:51:12,905 | INFO | 
+[*] Running backtest for: ADANIPORTS, WIPRO, ETERNAL
+2026-06-05 17:51:12,905 | INFO | ======================================================================
+2026-06-05 17:51:12,905 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 17:51:12,906 | INFO | ======================================================================
+2026-06-05 17:51:12,906 | INFO | [BACKTEST] Fetching 30d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:51:17,497 | INFO | [BACKTEST] ADANIPORTS: 1765 x 5m | 603 x 15m | 305 x 30m candles
+2026-06-05 17:51:18,818 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:51:18,818 | INFO | ======================================================================
+2026-06-05 17:51:18,818 | INFO |   Period         : 2026-05-06 to 2026-06-05
+2026-06-05 17:51:18,818 | INFO |   Total Trades   : 1
+2026-06-05 17:51:18,818 | INFO |   Wins           : 1 (100.0%)
+2026-06-05 17:51:18,819 | INFO |   Losses         : 0
+2026-06-05 17:51:18,819 | INFO |   Win Rate       : 100.0%
+2026-06-05 17:51:18,819 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:51:18,819 | INFO |   Net P&L        : Rs.+9,675.37 (+4.84%)
+2026-06-05 17:51:18,819 | INFO |   Avg Win        : Rs.9,675.37
+2026-06-05 17:51:18,819 | INFO |   Avg Loss       : Rs.0.00
+2026-06-05 17:51:18,819 | INFO |   Max Drawdown   : 0.00%
+2026-06-05 17:51:18,819 | INFO | ======================================================================
+2026-06-05 17:51:18,819 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:51:18,819 | WARNING |   - Profit factor 0.00 < 1.1
+2026-06-05 17:51:18,820 | INFO | 
+[FAIL] ADANIPORTS: 100.0% WR | 0.00 PF | Rs.+9,675 | DD 0.0%
+2026-06-05 17:51:18,820 | INFO | 
+[BACKTEST] Testing WIPRO - Last 30 days
+2026-06-05 17:51:18,820 | INFO | ======================================================================
+2026-06-05 17:51:18,820 | INFO | [BACKTEST] Fetching 30d of candles for WIPRO in 7-day chunks...
+2026-06-05 17:51:23,273 | INFO | [BACKTEST] WIPRO: 1771 x 5m | 605 x 15m | 307 x 30m candles
+2026-06-05 17:51:24,579 | WARNING | [BACKTEST] No trades generated for WIPRO
+2026-06-05 17:51:24,579 | WARNING | 
+[SKIP] WIPRO: Could not fetch historical data
+2026-06-05 17:51:24,579 | INFO | 
+[BACKTEST] Testing ETERNAL - Last 30 days
+2026-06-05 17:51:24,579 | INFO | ======================================================================
+2026-06-05 17:51:24,579 | INFO | [BACKTEST] Fetching 30d of candles for ETERNAL in 7-day chunks...
+2026-06-05 17:51:28,960 | INFO | [BACKTEST] ETERNAL: 1769 x 5m | 605 x 15m | 307 x 30m candles
+2026-06-05 17:51:30,180 | WARNING | [BACKTEST] No trades generated for ETERNAL
+2026-06-05 17:51:30,180 | WARNING | 
+[SKIP] ETERNAL: Could not fetch historical data
+2026-06-05 17:51:30,181 | INFO | ======================================================================
+2026-06-05 17:52:00,178 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:52:00,179 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:52:00,179 | INFO | 
+======================================================================
+2026-06-05 17:52:00,179 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:52:00,179 | INFO | ======================================================================
+2026-06-05 17:52:00,179 | INFO |   Date          : 2026-06-05
+2026-06-05 17:52:00,180 | INFO |   Total Signals : 0
+2026-06-05 17:52:00,180 | INFO |   Trades Taken  : 0
+2026-06-05 17:52:00,180 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:52:00,180 | INFO |   Mode          : [PAPER]
+2026-06-05 17:52:00,180 | INFO | ======================================================================
+2026-06-05 17:52:00,181 | INFO | 
+[OK] Session ended
+2026-06-05 17:52:47,063 | INFO | ======================================================================
+2026-06-05 17:52:47,063 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:52:47,063 | INFO | ======================================================================
+2026-06-05 17:52:47,063 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:52:47,064 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:52:47,064 | INFO |   Max Trades   : 2/day
+2026-06-05 17:52:47,064 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 17:52:47,064 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:52:47,064 | INFO | ======================================================================
+2026-06-05 17:52:47,443 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:52:47,845 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:52:47,845 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 17:52:47,845 | INFO | ======================================================================
+2026-06-05 17:52:47,846 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 90 days
+2026-06-05 17:52:47,846 | INFO | ======================================================================
+2026-06-05 17:52:47,846 | INFO | [BACKTEST] Fetching 90d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:53:01,097 | INFO | [BACKTEST] ADANIPORTS: 4760 x 5m | 1632 x 15m | 823 x 30m candles
+2026-06-05 17:53:04,847 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:53:04,847 | INFO | ======================================================================
+2026-06-05 17:53:04,847 | INFO |   Period         : 2026-03-07 to 2026-06-05
+2026-06-05 17:53:04,847 | INFO |   Total Trades   : 3
+2026-06-05 17:53:04,847 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 17:53:04,848 | INFO |   Losses         : 3
+2026-06-05 17:53:04,848 | INFO |   Win Rate       : 0.0%
+2026-06-05 17:53:04,848 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:53:04,848 | INFO |   Net P&L        : Rs.-13,189.17 (-6.59%)
+2026-06-05 17:53:04,848 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 17:53:04,848 | INFO |   Avg Loss       : Rs.4,396.39
+2026-06-05 17:53:04,848 | INFO |   Max Drawdown   : 6.59%
+2026-06-05 17:53:04,848 | INFO | ======================================================================
+2026-06-05 17:53:04,848 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:53:04,848 | WARNING |   - Win rate 0.0% < 50.0%
+2026-06-05 17:53:04,848 | WARNING |   - Profit factor 0.00 < 1.1
+2026-06-05 17:53:04,849 | INFO | 
+[FAIL] ADANIPORTS: 0.0% WR | 0.00 PF | Rs.-13,189 | DD 6.6%
+2026-06-05 17:53:04,849 | INFO | ======================================================================
+2026-06-05 17:53:21,632 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:53:21,632 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:53:21,632 | INFO | 
+======================================================================
+2026-06-05 17:53:21,632 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:53:21,632 | INFO | ======================================================================
+2026-06-05 17:53:21,633 | INFO |   Date          : 2026-06-05
+2026-06-05 17:53:21,633 | INFO |   Total Signals : 0
+2026-06-05 17:53:21,633 | INFO |   Trades Taken  : 0
+2026-06-05 17:53:21,633 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:53:21,633 | INFO |   Mode          : [PAPER]
+2026-06-05 17:53:21,633 | INFO | ======================================================================
+2026-06-05 17:53:21,633 | INFO | 
+[OK] Session ended
+2026-06-05 17:53:23,890 | INFO | ======================================================================
+2026-06-05 17:53:23,890 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:53:23,891 | INFO | ======================================================================
+2026-06-05 17:53:23,891 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:53:23,891 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:53:23,891 | INFO |   Max Trades   : 2/day
+2026-06-05 17:53:23,891 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 17:53:23,891 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:53:23,891 | INFO | ======================================================================
+2026-06-05 17:53:24,237 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:53:24,588 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:53:24,589 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 17:53:24,589 | INFO | ======================================================================
+2026-06-05 17:53:24,589 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 15 days
+2026-06-05 17:53:24,589 | INFO | ======================================================================
+2026-06-05 17:53:24,589 | INFO | [BACKTEST] Fetching 15d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:53:26,798 | INFO | [BACKTEST] ADANIPORTS: 880 x 5m | 301 x 15m | 153 x 30m candles
+2026-06-05 17:53:27,360 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:53:27,360 | INFO | ======================================================================
+2026-06-05 17:53:27,360 | INFO |   Period         : 2026-05-21 to 2026-06-05
+2026-06-05 17:53:27,360 | INFO |   Total Trades   : 1
+2026-06-05 17:53:27,361 | INFO |   Wins           : 0 (0.0%)
+2026-06-05 17:53:27,361 | INFO |   Losses         : 1
+2026-06-05 17:53:27,361 | INFO |   Win Rate       : 0.0%
+2026-06-05 17:53:27,361 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:53:27,361 | INFO |   Net P&L        : Rs.-4,514.57 (-2.26%)
+2026-06-05 17:53:27,361 | INFO |   Avg Win        : Rs.0.00
+2026-06-05 17:53:27,361 | INFO |   Avg Loss       : Rs.4,514.57
+2026-06-05 17:53:27,361 | INFO |   Max Drawdown   : 2.26%
+2026-06-05 17:53:27,361 | INFO | ======================================================================
+2026-06-05 17:53:27,361 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:53:27,361 | WARNING |   - Win rate 0.0% < 50.0%
+2026-06-05 17:53:27,361 | WARNING |   - Profit factor 0.00 < 1.1
+2026-06-05 17:53:27,362 | INFO | 
+[FAIL] ADANIPORTS: 0.0% WR | 0.00 PF | Rs.-4,515 | DD 2.3%
+2026-06-05 17:53:27,362 | INFO | ======================================================================
+2026-06-05 17:53:43,535 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:53:43,535 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:53:43,535 | INFO | 
+======================================================================
+2026-06-05 17:53:43,535 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:53:43,535 | INFO | ======================================================================
+2026-06-05 17:53:43,536 | INFO |   Date          : 2026-06-05
+2026-06-05 17:53:43,536 | INFO |   Total Signals : 0
+2026-06-05 17:53:43,536 | INFO |   Trades Taken  : 0
+2026-06-05 17:53:43,536 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:53:43,536 | INFO |   Mode          : [PAPER]
+2026-06-05 17:53:43,536 | INFO | ======================================================================
+2026-06-05 17:53:43,536 | INFO | 
+[OK] Session ended
+2026-06-05 17:53:45,513 | INFO | ======================================================================
+2026-06-05 17:53:45,513 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:53:45,513 | INFO | ======================================================================
+2026-06-05 17:53:45,513 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:53:45,513 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:53:45,513 | INFO |   Max Trades   : 2/day
+2026-06-05 17:53:45,513 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 17:53:45,514 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:53:45,514 | INFO | ======================================================================
+2026-06-05 17:53:45,845 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:53:46,194 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:53:46,194 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 17:53:46,194 | INFO | ======================================================================
+2026-06-05 17:53:46,194 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 17:53:46,194 | INFO | ======================================================================
+2026-06-05 17:53:46,195 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:53:54,805 | INFO | [BACKTEST] ADANIPORTS: 3389 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 17:53:57,288 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:53:57,289 | INFO | ======================================================================
+2026-06-05 17:53:57,289 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 17:53:57,289 | INFO |   Total Trades   : 3
+2026-06-05 17:53:57,289 | INFO |   Wins           : 1 (33.3%)
+2026-06-05 17:53:57,289 | INFO |   Losses         : 2
+2026-06-05 17:53:57,289 | INFO |   Win Rate       : 33.3%
+2026-06-05 17:53:57,289 | INFO |   Profit Factor  : 1.06
+2026-06-05 17:53:57,289 | INFO |   Net P&L        : Rs.+570.35 (+0.29%)
+2026-06-05 17:53:57,289 | INFO |   Avg Win        : Rs.9,675.37
+2026-06-05 17:53:57,289 | INFO |   Avg Loss       : Rs.4,552.51
+2026-06-05 17:53:57,290 | INFO |   Max Drawdown   : 4.55%
+2026-06-05 17:53:57,290 | INFO | ======================================================================
+2026-06-05 17:53:57,290 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:53:57,290 | WARNING |   - Win rate 33.3% < 50.0%
+2026-06-05 17:53:57,290 | WARNING |   - Profit factor 1.06 < 1.1
+2026-06-05 17:53:57,290 | INFO | 
+[FAIL] ADANIPORTS: 33.3% WR | 1.06 PF | Rs.+570 | DD 4.6%
+2026-06-05 17:53:57,290 | INFO | ======================================================================
+2026-06-05 17:54:07,364 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:54:07,364 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:54:07,365 | INFO | 
+======================================================================
+2026-06-05 17:54:07,365 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:54:07,365 | INFO | ======================================================================
+2026-06-05 17:54:07,365 | INFO |   Date          : 2026-06-05
+2026-06-05 17:54:07,365 | INFO |   Total Signals : 0
+2026-06-05 17:54:07,365 | INFO |   Trades Taken  : 0
+2026-06-05 17:54:07,365 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:54:07,365 | INFO |   Mode          : [PAPER]
+2026-06-05 17:54:07,366 | INFO | ======================================================================
+2026-06-05 17:54:07,366 | INFO | 
+[OK] Session ended
+2026-06-05 17:54:12,194 | INFO | ======================================================================
+2026-06-05 17:54:12,194 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:54:12,194 | INFO | ======================================================================
+2026-06-05 17:54:12,195 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:54:12,195 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:54:12,195 | INFO |   Max Trades   : 2/day
+2026-06-05 17:54:12,195 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 17:54:12,195 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:54:12,195 | INFO | ======================================================================
+2026-06-05 17:54:12,552 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:54:12,925 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:54:12,926 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 17:54:12,926 | INFO | ======================================================================
+2026-06-05 17:54:12,927 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 30 days
+2026-06-05 17:54:12,927 | INFO | ======================================================================
+2026-06-05 17:54:12,927 | INFO | [BACKTEST] Fetching 30d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:54:17,544 | INFO | [BACKTEST] ADANIPORTS: 1765 x 5m | 603 x 15m | 305 x 30m candles
+2026-06-05 17:54:18,739 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 17:54:18,739 | INFO | ======================================================================
+2026-06-05 17:54:18,739 | INFO |   Period         : 2026-05-06 to 2026-06-05
+2026-06-05 17:54:18,740 | INFO |   Total Trades   : 1
+2026-06-05 17:54:18,740 | INFO |   Wins           : 1 (100.0%)
+2026-06-05 17:54:18,740 | INFO |   Losses         : 0
+2026-06-05 17:54:18,740 | INFO |   Win Rate       : 100.0%
+2026-06-05 17:54:18,740 | INFO |   Profit Factor  : 0.00
+2026-06-05 17:54:18,740 | INFO |   Net P&L        : Rs.+9,675.37 (+4.84%)
+2026-06-05 17:54:18,740 | INFO |   Avg Win        : Rs.9,675.37
+2026-06-05 17:54:18,740 | INFO |   Avg Loss       : Rs.0.00
+2026-06-05 17:54:18,740 | INFO |   Max Drawdown   : 0.00%
+2026-06-05 17:54:18,740 | INFO | ======================================================================
+2026-06-05 17:54:18,740 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 17:54:18,740 | WARNING |   - Profit factor 0.00 < 1.1
+2026-06-05 17:54:18,741 | INFO | 
+[FAIL] ADANIPORTS: 100.0% WR | 0.00 PF | Rs.+9,675 | DD 0.0%
+2026-06-05 17:54:18,741 | INFO | ======================================================================
+2026-06-05 17:54:50,893 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:54:50,894 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:54:50,894 | INFO | 
+======================================================================
+2026-06-05 17:54:50,894 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:54:50,894 | INFO | ======================================================================
+2026-06-05 17:54:50,895 | INFO |   Date          : 2026-06-05
+2026-06-05 17:54:50,895 | INFO |   Total Signals : 0
+2026-06-05 17:54:50,895 | INFO |   Trades Taken  : 0
+2026-06-05 17:54:50,895 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:54:50,895 | INFO |   Mode          : [PAPER]
+2026-06-05 17:54:50,895 | INFO | ======================================================================
+2026-06-05 17:54:50,896 | INFO | 
+[OK] Session ended
+2026-06-05 17:54:53,428 | INFO | ======================================================================
+2026-06-05 17:54:53,428 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:54:53,428 | INFO | ======================================================================
+2026-06-05 17:54:53,428 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:54:53,428 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:54:53,428 | INFO |   Max Trades   : 2/day
+2026-06-05 17:54:53,428 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 17:54:53,428 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:54:53,429 | INFO | ======================================================================
+2026-06-05 17:54:53,802 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:54:54,202 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:54:54,203 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 17:54:54,203 | INFO | ======================================================================
+2026-06-05 17:54:54,203 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 21 days
+2026-06-05 17:54:54,203 | INFO | ======================================================================
+2026-06-05 17:54:54,203 | INFO | [BACKTEST] Fetching 21d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:54:57,492 | INFO | [BACKTEST] ADANIPORTS: 1207 x 5m | 413 x 15m | 209 x 30m candles
+2026-06-05 17:54:58,257 | WARNING | [BACKTEST] No trades generated for ADANIPORTS
+2026-06-05 17:54:58,257 | WARNING | 
+[SKIP] ADANIPORTS: Could not fetch historical data
+2026-06-05 17:54:58,257 | INFO | ======================================================================
+2026-06-05 17:55:40,836 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:55:40,836 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:55:40,836 | INFO | 
+======================================================================
+2026-06-05 17:55:40,836 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:55:40,836 | INFO | ======================================================================
+2026-06-05 17:55:40,836 | INFO |   Date          : 2026-06-05
+2026-06-05 17:55:40,837 | INFO |   Total Signals : 0
+2026-06-05 17:55:40,837 | INFO |   Trades Taken  : 0
+2026-06-05 17:55:40,837 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:55:40,837 | INFO |   Mode          : [PAPER]
+2026-06-05 17:55:40,837 | INFO | ======================================================================
+2026-06-05 17:55:40,837 | INFO | 
+[OK] Session ended
+2026-06-05 17:57:43,111 | INFO | ======================================================================
+2026-06-05 17:57:43,111 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 17:57:43,111 | INFO | ======================================================================
+2026-06-05 17:57:43,111 | INFO |   Capital      : Rs.200,000
+2026-06-05 17:57:43,112 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 17:57:43,112 | INFO |   Max Trades   : 2/day
+2026-06-05 17:57:43,112 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 17:57:43,112 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 17:57:43,112 | INFO | ======================================================================
+2026-06-05 17:57:43,459 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 17:57:43,828 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 17:57:43,828 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 17:57:43,828 | INFO | ======================================================================
+2026-06-05 17:57:43,829 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 21 days
+2026-06-05 17:57:43,829 | INFO | ======================================================================
+2026-06-05 17:57:43,829 | INFO | [BACKTEST] Fetching 21d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 17:57:47,071 | INFO | [BACKTEST] ADANIPORTS: 1207 x 5m | 413 x 15m | 209 x 30m candles
+2026-06-05 17:57:47,845 | WARNING | [BACKTEST] No trades generated for ADANIPORTS
+2026-06-05 17:57:47,845 | WARNING | 
+[SKIP] ADANIPORTS: Could not fetch historical data
+2026-06-05 17:57:47,846 | INFO | ======================================================================
+2026-06-05 17:57:51,709 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 17:57:51,710 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 17:57:51,710 | INFO | 
+======================================================================
+2026-06-05 17:57:51,710 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 17:57:51,710 | INFO | ======================================================================
+2026-06-05 17:57:51,710 | INFO |   Date          : 2026-06-05
+2026-06-05 17:57:51,710 | INFO |   Total Signals : 0
+2026-06-05 17:57:51,711 | INFO |   Trades Taken  : 0
+2026-06-05 17:57:51,711 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 17:57:51,711 | INFO |   Mode          : [PAPER]
+2026-06-05 17:57:51,711 | INFO | ======================================================================
+2026-06-05 17:57:51,711 | INFO | 
+[OK] Session ended
+2026-06-05 18:45:12,052 | INFO | ======================================================================
+2026-06-05 18:45:12,052 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 18:45:12,053 | INFO | ======================================================================
+2026-06-05 18:45:12,053 | INFO |   Capital      : Rs.200,000
+2026-06-05 18:45:12,053 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 18:45:12,053 | INFO |   Max Trades   : 2/day
+2026-06-05 18:45:12,053 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 18:45:12,053 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 18:45:12,053 | INFO | ======================================================================
+2026-06-05 18:45:12,529 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 18:45:13,033 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 18:45:13,033 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 18:45:13,034 | INFO | ======================================================================
+2026-06-05 18:45:13,034 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 21 days
+2026-06-05 18:45:13,035 | INFO | ======================================================================
+2026-06-05 18:45:13,035 | INFO | [BACKTEST] Fetching 21d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 18:45:17,376 | INFO | [BACKTEST] ADANIPORTS: 1207 x 5m | 413 x 15m | 209 x 30m candles
+2026-06-05 18:45:18,322 | WARNING | [BACKTEST] No trades generated for ADANIPORTS
+2026-06-05 18:45:18,323 | WARNING | 
+[SKIP] ADANIPORTS: Could not fetch historical data
+2026-06-05 18:45:18,323 | INFO | ======================================================================
+2026-06-05 18:46:09,262 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 18:46:09,262 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 18:46:09,262 | INFO | 
+======================================================================
+2026-06-05 18:46:09,263 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 18:46:09,263 | INFO | ======================================================================
+2026-06-05 18:46:09,263 | INFO |   Date          : 2026-06-05
+2026-06-05 18:46:09,264 | INFO |   Total Signals : 0
+2026-06-05 18:46:09,264 | INFO |   Trades Taken  : 0
+2026-06-05 18:46:09,264 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 18:46:09,264 | INFO |   Mode          : [PAPER]
+2026-06-05 18:46:09,265 | INFO | ======================================================================
+2026-06-05 18:46:09,265 | INFO | 
+[OK] Session ended
+2026-06-05 18:46:12,520 | INFO | ======================================================================
+2026-06-05 18:46:12,521 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 18:46:12,521 | INFO | ======================================================================
+2026-06-05 18:46:12,521 | INFO |   Capital      : Rs.200,000
+2026-06-05 18:46:12,521 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 18:46:12,521 | INFO |   Max Trades   : 2/day
+2026-06-05 18:46:12,521 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 18:46:12,521 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 18:46:12,521 | INFO | ======================================================================
+2026-06-05 18:46:12,953 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 18:46:13,401 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 18:46:13,402 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 18:46:13,402 | INFO | ======================================================================
+2026-06-05 18:46:13,403 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 60 days
+2026-06-05 18:46:13,403 | INFO | ======================================================================
+2026-06-05 18:46:13,403 | INFO | [BACKTEST] Fetching 60d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 18:46:24,142 | INFO | [BACKTEST] ADANIPORTS: 3389 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 18:46:26,966 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 18:46:26,966 | INFO | ======================================================================
+2026-06-05 18:46:26,967 | INFO |   Period         : 2026-04-06 to 2026-06-05
+2026-06-05 18:46:26,967 | INFO |   Total Trades   : 10
+2026-06-05 18:46:26,967 | INFO |   Wins           : 1 (10.0%)
+2026-06-05 18:46:26,967 | INFO |   Losses         : 8
+2026-06-05 18:46:26,967 | INFO |   Win Rate       : 10.0%
+2026-06-05 18:46:26,967 | INFO |   Profit Factor  : 0.09
+2026-06-05 18:46:26,967 | INFO |   Net P&L        : Rs.+nan (+nan%)
+2026-06-05 18:46:26,967 | INFO |   Avg Win        : Rs.3,169.75
+2026-06-05 18:46:26,967 | INFO |   Avg Loss       : Rs.4,248.60
+2026-06-05 18:46:26,968 | INFO |   Max Drawdown   : 8.39%
+2026-06-05 18:46:26,968 | INFO | ======================================================================
+2026-06-05 18:46:26,968 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 18:46:26,968 | WARNING |   - Win rate 10.0% < 50.0%
+2026-06-05 18:46:26,968 | WARNING |   - Profit factor 0.09 < 1.1
+2026-06-05 18:46:26,968 | INFO | 
+[FAIL] ADANIPORTS: 10.0% WR | 0.09 PF | Rs.+nan | DD 8.4%
+2026-06-05 18:46:26,968 | INFO | ======================================================================
+2026-06-05 18:47:25,048 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 18:47:25,048 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 18:47:25,049 | INFO | 
+======================================================================
+2026-06-05 18:47:25,049 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 18:47:25,049 | INFO | ======================================================================
+2026-06-05 18:47:25,049 | INFO |   Date          : 2026-06-05
+2026-06-05 18:47:25,049 | INFO |   Total Signals : 0
+2026-06-05 18:47:25,050 | INFO |   Trades Taken  : 0
+2026-06-05 18:47:25,050 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 18:47:25,050 | INFO |   Mode          : [PAPER]
+2026-06-05 18:47:25,050 | INFO | ======================================================================
+2026-06-05 18:47:25,051 | INFO | 
+[OK] Session ended
+2026-06-05 18:47:45,006 | INFO | ======================================================================
+2026-06-05 18:47:45,006 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 18:47:45,006 | INFO | ======================================================================
+2026-06-05 18:47:45,007 | INFO |   Capital      : Rs.200,000
+2026-06-05 18:47:45,007 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 18:47:45,007 | INFO |   Max Trades   : 2/day
+2026-06-05 18:47:45,007 | INFO |   Stocks       : ADANIPORTS
+2026-06-05 18:47:45,007 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 18:47:45,007 | INFO | ======================================================================
+2026-06-05 18:47:45,424 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 18:47:45,840 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 18:47:45,841 | INFO | 
+[*] Running backtest for: ADANIPORTS
+2026-06-05 18:47:45,841 | INFO | ======================================================================
+2026-06-05 18:47:45,842 | INFO | 
+[BACKTEST] Testing ADANIPORTS - Last 40 days
+2026-06-05 18:47:45,842 | INFO | ======================================================================
+2026-06-05 18:47:45,842 | INFO | [BACKTEST] Fetching 40d of candles for ADANIPORTS in 7-day chunks...
+2026-06-05 18:47:52,661 | INFO | [BACKTEST] ADANIPORTS: 2178 x 5m | 745 x 15m | 375 x 30m candles
+2026-06-05 18:47:54,401 | INFO | 
+[BACKTEST RESULTS] ADANIPORTS
+2026-06-05 18:47:54,401 | INFO | ======================================================================
+2026-06-05 18:47:54,401 | INFO |   Period         : 2026-04-26 to 2026-06-05
+2026-06-05 18:47:54,401 | INFO |   Total Trades   : 8
+2026-06-05 18:47:54,401 | INFO |   Wins           : 1 (12.5%)
+2026-06-05 18:47:54,401 | INFO |   Losses         : 6
+2026-06-05 18:47:54,402 | INFO |   Win Rate       : 12.5%
+2026-06-05 18:47:54,402 | INFO |   Profit Factor  : 0.12
+2026-06-05 18:47:54,402 | INFO |   Net P&L        : Rs.+nan (+nan%)
+2026-06-05 18:47:54,402 | INFO |   Avg Win        : Rs.3,169.75
+2026-06-05 18:47:54,402 | INFO |   Avg Loss       : Rs.4,257.00
+2026-06-05 18:47:54,402 | INFO |   Max Drawdown   : 4.17%
+2026-06-05 18:47:54,403 | INFO | ======================================================================
+2026-06-05 18:47:54,403 | WARNING | [FAIL] ADANIPORTS FAILED backtest criteria
+2026-06-05 18:47:54,403 | WARNING |   - Win rate 12.5% < 50.0%
+2026-06-05 18:47:54,403 | WARNING |   - Profit factor 0.12 < 1.1
+2026-06-05 18:47:54,403 | INFO | 
+[FAIL] ADANIPORTS: 12.5% WR | 0.12 PF | Rs.+nan | DD 4.2%
+2026-06-05 18:47:54,404 | INFO | ======================================================================
+2026-06-05 18:48:38,569 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 18:48:38,570 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 18:48:38,570 | INFO | 
+======================================================================
+2026-06-05 18:48:38,570 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 18:48:38,570 | INFO | ======================================================================
+2026-06-05 18:48:38,571 | INFO |   Date          : 2026-06-05
+2026-06-05 18:48:38,571 | INFO |   Total Signals : 0
+2026-06-05 18:48:38,571 | INFO |   Trades Taken  : 0
+2026-06-05 18:48:38,571 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 18:48:38,571 | INFO |   Mode          : [PAPER]
+2026-06-05 18:48:38,572 | INFO | ======================================================================
+2026-06-05 18:48:38,572 | INFO | 
+[OK] Session ended
+2026-06-05 18:48:41,201 | INFO | ======================================================================
+2026-06-05 18:48:41,202 | INFO |   GROWW SMC TRADING BOT
+2026-06-05 18:48:41,202 | INFO | ======================================================================
+2026-06-05 18:48:41,202 | INFO |   Capital      : Rs.200,000
+2026-06-05 18:48:41,202 | INFO |   Risk/Trade   : 2.0%
+2026-06-05 18:48:41,202 | INFO |   Max Trades   : 2/day
+2026-06-05 18:48:41,202 | INFO |   Stocks       : RELIANCE
+2026-06-05 18:48:41,202 | INFO |   Mode         : [PAPER TRADING]
+2026-06-05 18:48:41,203 | INFO | ======================================================================
+2026-06-05 18:48:41,647 | INFO | [OK] GrowwAPI initialized with token: eyJraWQiOiJaTUtjVXciLCJhbGciOiJFUzI1NiJ9...
+2026-06-05 18:48:42,120 | INFO | [OK] API connected! Test fetch returned 4 candles.
+2026-06-05 18:48:42,120 | INFO | 
+[*] Running backtest for: RELIANCE
+2026-06-05 18:48:42,121 | INFO | ======================================================================
+2026-06-05 18:48:42,121 | INFO | 
+[BACKTEST] Testing RELIANCE - Last 60 days
+2026-06-05 18:48:42,121 | INFO | ======================================================================
+2026-06-05 18:48:42,122 | INFO | [BACKTEST] Fetching 60d of candles for RELIANCE in 7-day chunks...
+2026-06-05 18:48:53,308 | INFO | [BACKTEST] RELIANCE: 3398 x 5m | 1160 x 15m | 586 x 30m candles
+2026-06-05 18:48:55,985 | WARNING | [BACKTEST] No trades generated for RELIANCE
+2026-06-05 18:48:55,986 | WARNING | 
+[SKIP] RELIANCE: Could not fetch historical data
+2026-06-05 18:48:55,986 | INFO | ======================================================================
+2026-06-05 18:49:04,852 | INFO | 
+[*] Starting market scan...
+
+2026-06-05 18:49:04,853 | INFO | [MARKET CLOSED] No new trades
+2026-06-05 18:49:04,853 | INFO | 
+======================================================================
+2026-06-05 18:49:04,853 | INFO |   [TRADING SESSION SUMMARY]
+2026-06-05 18:49:04,853 | INFO | ======================================================================
+2026-06-05 18:49:04,854 | INFO |   Date          : 2026-06-05
+2026-06-05 18:49:04,854 | INFO |   Total Signals : 0
+2026-06-05 18:49:04,854 | INFO |   Trades Taken  : 0
+2026-06-05 18:49:04,854 | INFO |   Daily PnL     : Rs.+0.00
+2026-06-05 18:49:04,855 | INFO |   Mode          : [PAPER]
+2026-06-05 18:49:04,855 | INFO | ======================================================================
+2026-06-05 18:49:04,855 | INFO | 
+[OK] Session ended
